@@ -36,7 +36,7 @@
          the article compares. -->
     <sonar.cpd.exclusions>**/*.java</sonar.cpd.exclusions>
 
-    <sonar.issue.ignore.multicriteria>systemOut,ignoredResult,nonFinalField,lambda</sonar.issue.ignore.multicriteria>
+    <sonar.issue.ignore.multicriteria>systemOut,ignoredResult,nonFinalField,lambda,literal,finalField</sonar.issue.ignore.multicriteria>
     <!-- The stopwatch programs print their measurements; System.out is the program's output, not
          logging. -->
     <sonar.issue.ignore.multicriteria.systemOut.ruleKey>java:S106</sonar.issue.ignore.multicriteria.systemOut.ruleKey>
@@ -53,6 +53,13 @@
          nothing but the one call that differs. -->
     <sonar.issue.ignore.multicriteria.lambda.ruleKey>java:S1612</sonar.issue.ignore.multicriteria.lambda.ruleKey>
     <sonar.issue.ignore.multicriteria.lambda.resourceKey>**/StopwatchTwoCandidates.java</sonar.issue.ignore.multicriteria.lambda.resourceKey>
+    <!-- ConstantFoldingBenchmark compares a string literal with the same string from a final and
+         from a non-final instance field; a shared constant or a static field would make all three
+         the same case. -->
+    <sonar.issue.ignore.multicriteria.literal.ruleKey>java:S1192</sonar.issue.ignore.multicriteria.literal.ruleKey>
+    <sonar.issue.ignore.multicriteria.literal.resourceKey>**/ConstantFoldingBenchmark.java</sonar.issue.ignore.multicriteria.literal.resourceKey>
+    <sonar.issue.ignore.multicriteria.finalField.ruleKey>java:S1170</sonar.issue.ignore.multicriteria.finalField.ruleKey>
+    <sonar.issue.ignore.multicriteria.finalField.resourceKey>**/ConstantFoldingBenchmark.java</sonar.issue.ignore.multicriteria.finalField.resourceKey>
   </properties>
 
   <dependencies>
