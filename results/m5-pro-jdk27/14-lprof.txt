@@ -1,0 +1,33 @@
+$ java -jar target/benchmarks.jar -lprof
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.openjdk.jmh.profile.AsyncProfiler$JavaApi in an unnamed module (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Supported profilers:
+          cl: Classloader profiling via standard MBeans 
+        comp: JIT compiler profiling via standard MBeans 
+          gc: GC profiling via standard MBeans 
+         jfr: Java Flight Recorder profiler 
+     mempool: Memory pool/footprint profiling via standard MBeans 
+      pauses: Pauses profiler 
+  safepoints: Safepoints profiler 
+       stack: Simple and naive Java stack profiler 
+
+Unsupported profilers:
+       async: <none> 
+Unable to load async-profiler. Ensure asyncProfiler library is on LD_LIBRARY_PATH (Linux), DYLD_LIBRARY_PATH (Mac OS), or -Djava.library.path. Alternatively, point to explicit library location with -prof async:libPath=<path>.
+   dtraceasm: <none> 
+[sudo: a password is required
+]
+        perf: <none> 
+[Cannot run program "perf": Exec failed, error: 2 (No such file or directory) ]
+     perfasm: <none> 
+[Cannot run program "perf": Exec failed, error: 2 (No such file or directory) ]
+     perfc2c: <none> 
+[Cannot run program "perf": Exec failed, error: 2 (No such file or directory) ]
+    perfnorm: <none> 
+[Cannot run program "perf": Exec failed, error: 2 (No such file or directory) ]
+    xperfasm: <none> 
+Unable to start the profiler. Try running JMH as Administrator, and ensure that previous profiling session is stopped. Use 'xperf -stop' to stop the active profiling session.: [Cannot run program "xperf": Exec failed, error: 2 (No such file or directory) ]
+
