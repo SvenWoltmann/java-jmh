@@ -36,7 +36,7 @@
          the article compares. -->
     <sonar.cpd.exclusions>**/*.java</sonar.cpd.exclusions>
 
-    <sonar.issue.ignore.multicriteria>systemOut,ignoredResult</sonar.issue.ignore.multicriteria>
+    <sonar.issue.ignore.multicriteria>systemOut,ignoredResult,nonFinalField,lambda</sonar.issue.ignore.multicriteria>
     <!-- The stopwatch programs print their measurements; System.out is the program's output, not
          logging. -->
     <sonar.issue.ignore.multicriteria.systemOut.ruleKey>java:S106</sonar.issue.ignore.multicriteria.systemOut.ruleKey>
@@ -45,6 +45,14 @@
          compiler does to such a call. -->
     <sonar.issue.ignore.multicriteria.ignoredResult.ruleKey>java:S2201</sonar.issue.ignore.multicriteria.ignoredResult.ruleKey>
     <sonar.issue.ignore.multicriteria.ignoredResult.resourceKey>**/*.java</sonar.issue.ignore.multicriteria.ignoredResult.resourceKey>
+    <!-- The benchmarks read their input from a non-final field on purpose: the JIT compiler must
+         not treat it as a constant, which is what ConstantFoldingBenchmark shows. -->
+    <sonar.issue.ignore.multicriteria.nonFinalField.ruleKey>java:S9438</sonar.issue.ignore.multicriteria.nonFinalField.ruleKey>
+    <sonar.issue.ignore.multicriteria.nonFinalField.resourceKey>**/*Benchmark.java</sonar.issue.ignore.multicriteria.nonFinalField.resourceKey>
+    <!-- The two candidates are written as lambdas of the same shape, so that the listing shows
+         nothing but the one call that differs. -->
+    <sonar.issue.ignore.multicriteria.lambda.ruleKey>java:S1612</sonar.issue.ignore.multicriteria.lambda.ruleKey>
+    <sonar.issue.ignore.multicriteria.lambda.resourceKey>**/StopwatchTwoCandidates.java</sonar.issue.ignore.multicriteria.lambda.resourceKey>
   </properties>
 
   <dependencies>
