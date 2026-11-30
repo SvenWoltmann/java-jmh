@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>eu.happycoders</groupId>
+  <artifactId>java-jmh</artifactId>
+  <version>1.0-SNAPSHOT</version>
+  <packaging>jar</packaging>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>25</maven.compiler.release>
+
+    <!-- Versions -->
+    <jmh.version>1.37</jmh.version>
+
+    <!-- Plugin versions -->
+    <compiler-plugin.version>3.16.0</compiler-plugin.version>
+    <shade-plugin.version>3.6.2</shade-plugin.version>
+    <surefire-plugin.version>3.6.1</surefire-plugin.version>
+    <spotless.version>3.12.0</spotless.version>
+    <google-java-format.version>1.36.1</google-java-format.version>
+    <jacoco.version>0.8.16</jacoco.version>
+
+    <!-- SonarQube Cloud setup -->
+    <sonar.projectKey>SvenWoltmann_java-jmh</sonar.projectKey>
+    <sonar.organization>svenwoltmann</sonar.organization>
+    <sonar.host.url>https://sonarcloud.io</sonar.host.url>
+    <sonar.coverage.jacoco.xmlReportPaths>${project.reporting.outputDirectory}/jacoco-ut/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
+    <!-- The classes are the benchmarks and stopwatch programs of the article; they measure JDK
+         methods, and there is nothing to unit-test in them. -->
+    <sonar.coverage.exclusions>**/*.java</sonar.coverage.exclusions>
+    <!-- The benchmarks repeat the same few lines with one difference each; that difference is what
+         the article compares. -->
+    <sonar.cpd.exclusions>**/*.java</sonar.cpd.exclusions>
+
+    <sonar.issue.ignore.multicriteria>systemOut,ignoredResult</sonar.issue.ignore.multicriteria>
+    <!-- The stopwatch programs print their measurements; System.out is the program's output, not
+         logging. -->
+    <sonar.issue.ignore.multicriteria.systemOut.ruleKey>java:S106</sonar.issue.ignore.multicriteria.systemOut.ruleKey>
+    <sonar.issue.ignore.multicriteria.systemOut.resourceKey>**/stopwatch/*.java</sonar.issue.ignore.multicriteria.systemOut.resourceKey>
+    <!-- These classes call a method and drop its result on purpose: the article shows what the JIT
+         compiler does to such a call. -->
+    <sonar.issue.ignore.multicriteria.ignoredResult.ruleKey>java:S2201</sonar.issue.ignore.multicriteria.ignoredResult.ruleKey>
+    <sonar.issue.ignore.multicriteria.ignoredResult.resourceKey>**/*.java</sonar.issue.ignore.multicriteria.ignoredResult.resourceKey>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.openjdk.jmh</groupId>
+      <artifactId>jmh-core</artifactId>
+      <version>${jmh.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.openjdk.jmh</groupId>
+      <artifactId>jmh-generator-annprocess</artifactId>
+      <version>${jmh.version}</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>${compiler-plugin.version}</version>
+        <configuration>
+          <!-- Since JDK 23, javac no longer discovers annotation processors on the classpath, so
+               JMH's generator has to be named here. Without it the build succeeds but produces a
+               JAR without META-INF/BenchmarkList, and every run ends with "Unable to find the
+               resource: /META-INF/BenchmarkList". -->
+          <annotationProcessorPaths>
+            <path>
+              <groupId>org.openjdk.jmh</groupId>
+              <artifactId>jmh-generator-annprocess</artifactId>
+              <version>${jmh.version}</version>
+            </path>
+          </annotationProcessorPaths>
+        </configuration>
+      </plugin>
+
+      <!-- Packages the benchmarks and JMH itself into target/benchmarks.jar, so a run is
+           `java -jar target/benchmarks.jar` under any JDK - the setup of the JMH archetype. -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-shade-plugin</artifactId>
+        <version>${shade-plugin.version}</version>
+        <executions>
+          <execution>
+            <phase>package</phase>
+            <goals>
+              <goal>shade</goal>
+            </goals>
+            <configuration>
+              <finalName>benchmarks</finalName>
+              <createDependencyReducedPom>false</createDependencyReducedPom>
+              <transformers>
+                <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+                  <mainClass>org.openjdk.jmh.Main</mainClass>
+                </transformer>
+              </transformers>
+              <filters>
+                <filter>
+                  <artifact>*:*</artifact>
+                  <excludes>
+                    <exclude>META-INF/*.SF</exclude>
+                    <exclude>META-INF/*.DSA</exclude>
+                    <exclude>META-INF/*.RSA</exclude>
+                  </excludes>
+                </filter>
+              </filters>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+
+      <!-- Unit test runner -->
+      <plugin>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>${surefire-plugin.version}</version>
+        <configuration>
+          <argLine>${surefireArgLine}</argLine>
+        </configuration>
+      </plugin>
+
+      <!-- Spotless plugin to verify code style -->
+      <plugin>
+        <groupId>com.diffplug.spotless</groupId>
+        <artifactId>spotless-maven-plugin</artifactId>
+        <version>${spotless.version}</version>
+        <configuration>
+          <java>
+            <googleJavaFormat>
+              <version>${google-java-format.version}</version>
+              <style>GOOGLE</style>
+            </googleJavaFormat>
+            <lineEndings>UNIX</lineEndings>
+          </java>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+
+  <profiles>
+    <!-- Use this profile to measure the code coverage with JaCoCo -->
+    <profile>
+      <id>test-coverage</id>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.jacoco</groupId>
+            <artifactId>jacoco-maven-plugin</artifactId>
+            <version>${jacoco.version}</version>
+            <executions>
+              <execution>
+                <id>pre-unit-test</id>
+                <goals>
+                  <goal>prepare-agent</goal>
+                </goals>
+                <configuration>
+                  <destFile>${project.build.directory}/coverage-reports/jacoco-ut.exec</destFile>
+                  <propertyName>surefireArgLine</propertyName>
+                </configuration>
+              </execution>
+              <execution>
+                <id>post-unit-test</id>
+                <phase>test</phase>
+                <goals>
+                  <goal>report</goal>
+                </goals>
+                <configuration>
+                  <dataFile>${project.build.directory}/coverage-reports/jacoco-ut.exec</dataFile>
+                  <outputDirectory>${project.reporting.outputDirectory}/jacoco-ut</outputDirectory>
+                </configuration>
+              </execution>
+            </executions>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+  </profiles>
+</project>
