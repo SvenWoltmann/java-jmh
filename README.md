@@ -27,10 +27,11 @@ All in the package `eu.happycoders.jmh`:
 
 * `IntToStringBenchmark` – the first benchmark: `Integer.toString()` in one method, everything else left to the JMH defaults
 * `BaselineBenchmark` – an empty method and one that returns its input: what a call through the harness costs
-* `DeadCodeBenchmark` – the conversion with its result dropped, returned, and handed to a `Blackhole`
-* `ConstantFoldingBenchmark` – a constant as input against a non-final field
+* `DeadCodeBenchmark` – a result that is dropped, returned, or handed to a `Blackhole`, for `Math.log()` and for `Integer.toString()`
+* `ConstantFoldingBenchmark` – a constant as input against a non-final field, for `Integer.parseInt()` and for `Integer.toString()`
 * `LoopBenchmark` – one conversion per call against a loop in the benchmark method with `@OperationsPerInvocation`
-* `TestDataBenchmark` – the same number in every call against random numbers; sorted against shuffled input for a loop with a branch
+* `SortedDataBenchmark` – a loop with a branch over sorted and over shuffled numbers, for a thousand and for a million elements
+* `SingleTypeBenchmark` – `toString()` on an array that holds one type against an array that mixes three
 * `BatchSizeBenchmark` – appending to an `ArrayList` for one second per iteration against `SingleShotTime` with a batch size of 10,000
 
 ## Stopwatch programs
@@ -38,8 +39,9 @@ All in the package `eu.happycoders.jmh`:
 The package `eu.happycoders.jmh.stopwatch` holds what the article measures without JMH, with `System.nanoTime()`:
 
 * `Stopwatch` – a million conversions, timed once
-* `StopwatchRounds` – the same measurement ten times in one JVM
-* `StopwatchUnusedResult` – the loop without anybody using its result
+* `StopwatchRounds` – the same measurement thirty times in one JVM
+* `StopwatchLogarithm` – a million logarithms per round, added up
+* `StopwatchUnusedResult` – the same loop without anybody using the logarithms
 * `StopwatchTwoCandidates` – two ways to convert, one after the other; with the argument `reverse` in the opposite order
 
 Run them after `mvn compile`, for example:
@@ -47,3 +49,7 @@ Run them after `mvn compile`, for example:
 ```
 java -cp target/classes eu.happycoders.jmh.stopwatch.Stopwatch
 ```
+
+## Results
+
+`results/m5-pro-jdk27/` holds the logs and JSON files of the runs the article quotes, measured on JDK 27 on an Apple M5 Pro, with a summary in its `README.md`.

@@ -1,0 +1,157 @@
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.Stopwatch   # run 1
+9.2 ns per call (checksum: 5888890)
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.Stopwatch   # run 2
+9.1 ns per call (checksum: 5888890)
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.Stopwatch   # run 3
+9.3 ns per call (checksum: 5888890)
+
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchRounds
+Round  1:   9.3 ns per call (checksum: 5888890)
+Round  2:   8.1 ns per call (checksum: 5888890)
+Round  3:   4.9 ns per call (checksum: 5888890)
+Round  4:   3.3 ns per call (checksum: 5888890)
+Round  5:   3.6 ns per call (checksum: 5888890)
+Round  6:   3.2 ns per call (checksum: 5888890)
+Round  7:   3.6 ns per call (checksum: 5888890)
+Round  8:   3.3 ns per call (checksum: 5888890)
+Round  9:   4.4 ns per call (checksum: 5888890)
+Round 10:   5.6 ns per call (checksum: 5888890)
+Round 11:   5.7 ns per call (checksum: 5888890)
+Round 12:   5.5 ns per call (checksum: 5888890)
+Round 13:   5.5 ns per call (checksum: 5888890)
+Round 14:   5.6 ns per call (checksum: 5888890)
+Round 15:   5.6 ns per call (checksum: 5888890)
+Round 16:   5.6 ns per call (checksum: 5888890)
+Round 17:   3.2 ns per call (checksum: 5888890)
+Round 18:   3.3 ns per call (checksum: 5888890)
+Round 19:   3.3 ns per call (checksum: 5888890)
+Round 20:   3.2 ns per call (checksum: 5888890)
+Round 21:   3.2 ns per call (checksum: 5888890)
+Round 22:   3.6 ns per call (checksum: 5888890)
+Round 23:   4.1 ns per call (checksum: 5888890)
+Round 24:   3.2 ns per call (checksum: 5888890)
+Round 25:   3.3 ns per call (checksum: 5888890)
+Round 26:   3.4 ns per call (checksum: 5888890)
+Round 27:   3.4 ns per call (checksum: 5888890)
+Round 28:   3.4 ns per call (checksum: 5888890)
+Round 29:   3.5 ns per call (checksum: 5888890)
+Round 30:   3.8 ns per call (checksum: 5888890)
+
+$ java -Xlog:gc -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchRounds   # GC pauses only
+[0.016s][info][gc] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 9M->1M(24M) 0.251ms
+[0.017s][info][gc] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 9M->1M(32M) 0.167ms
+[0.019s][info][gc] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 9M->1M(96M) 0.159ms
+Round  1:   9.1 ns per call (checksum: 5888890)
+Round  2:   7.8 ns per call (checksum: 5888890)
+[0.044s][info][gc] GC(3) Pause Young (Normal) (G1 Evacuation Pause) 49M->1M(96M) 0.443ms
+Round  3:   4.7 ns per call (checksum: 5888890)
+Round  4:   3.3 ns per call (checksum: 5888890)
+[0.051s][info][gc] GC(4) Pause Young (Normal) (G1 Evacuation Pause) 49M->1M(96M) 0.321ms
+Round  5:   3.8 ns per call (checksum: 5888890)
+Round  6:   3.5 ns per call (checksum: 5888890)
+[0.059s][info][gc] GC(5) Pause Young (Normal) (G1 Evacuation Pause) 49M->1M(96M) 0.283ms
+Round  7:   3.6 ns per call (checksum: 5888890)
+Round  8:   3.3 ns per call (checksum: 5888890)
+[0.067s][info][gc] GC(6) Pause Young (Normal) (G1 Evacuation Pause) 49M->1M(288M) 0.345ms
+Round  9:   4.3 ns per call (checksum: 5888890)
+Round 10:   5.5 ns per call (checksum: 5888890)
+Round 11:   5.4 ns per call (checksum: 5888890)
+Round 12:   5.5 ns per call (checksum: 5888890)
+Round 13:   5.5 ns per call (checksum: 5888890)
+Round 14:   5.5 ns per call (checksum: 5888890)
+Round 15:   5.6 ns per call (checksum: 5888890)
+[0.107s][info][gc] GC(7) Pause Young (Normal) (G1 Evacuation Pause) 161M->1M(288M) 0.423ms
+Round 16:   5.7 ns per call (checksum: 5888890)
+Round 17:   3.3 ns per call (checksum: 5888890)
+Round 18:   3.4 ns per call (checksum: 5888890)
+Round 19:   3.4 ns per call (checksum: 5888890)
+Round 20:   3.5 ns per call (checksum: 5888890)
+Round 21:   3.1 ns per call (checksum: 5888890)
+Round 22:   3.3 ns per call (checksum: 5888890)
+[0.131s][info][gc] GC(8) Pause Young (Normal) (G1 Evacuation Pause) 161M->1M(288M) 0.300ms
+Round 23:   3.9 ns per call (checksum: 5888890)
+Round 24:   3.3 ns per call (checksum: 5888890)
+Round 25:   3.4 ns per call (checksum: 5888890)
+Round 26:   3.3 ns per call (checksum: 5888890)
+Round 27:   3.4 ns per call (checksum: 5888890)
+Round 28:   3.5 ns per call (checksum: 5888890)
+Round 29:   3.3 ns per call (checksum: 5888890)
+[0.156s][info][gc] GC(9) Pause Young (Normal) (G1 Evacuation Pause) 161M->1M(288M) 0.319ms
+Round 30:   3.6 ns per call (checksum: 5888890)
+
+$ java -Xms4g -Xmx4g -XX:+AlwaysPreTouch -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchRounds
+Round  1:   7.4 ns per call (checksum: 5888890)
+Round  2:   6.2 ns per call (checksum: 5888890)
+Round  3:   4.0 ns per call (checksum: 5888890)
+Round  4:   3.8 ns per call (checksum: 5888890)
+Round  5:   3.9 ns per call (checksum: 5888890)
+Round  6:   4.2 ns per call (checksum: 5888890)
+Round  7:   3.9 ns per call (checksum: 5888890)
+Round  8:   4.2 ns per call (checksum: 5888890)
+Round  9:   4.7 ns per call (checksum: 5888890)
+Round 10:   3.5 ns per call (checksum: 5888890)
+Round 11:   3.5 ns per call (checksum: 5888890)
+Round 12:   3.3 ns per call (checksum: 5888890)
+Round 13:   3.3 ns per call (checksum: 5888890)
+Round 14:   3.4 ns per call (checksum: 5888890)
+Round 15:   3.5 ns per call (checksum: 5888890)
+Round 16:   3.3 ns per call (checksum: 5888890)
+Round 17:   3.5 ns per call (checksum: 5888890)
+Round 18:   4.0 ns per call (checksum: 5888890)
+Round 19:   3.9 ns per call (checksum: 5888890)
+Round 20:   4.0 ns per call (checksum: 5888890)
+Round 21:   3.9 ns per call (checksum: 5888890)
+Round 22:   4.0 ns per call (checksum: 5888890)
+Round 23:   4.0 ns per call (checksum: 5888890)
+Round 24:   3.9 ns per call (checksum: 5888890)
+Round 25:   4.1 ns per call (checksum: 5888890)
+Round 26:   4.2 ns per call (checksum: 5888890)
+Round 27:   4.1 ns per call (checksum: 5888890)
+Round 28:   3.9 ns per call (checksum: 5888890)
+Round 29:   4.0 ns per call (checksum: 5888890)
+Round 30:   3.9 ns per call (checksum: 5888890)
+
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchLogarithm
+Round  1:  3.63 ns per call (checksum: 12815518.4)
+Round  2:  3.80 ns per call (checksum: 12815518.4)
+Round  3:  3.24 ns per call (checksum: 12815518.4)
+Round  4:  3.18 ns per call (checksum: 12815518.4)
+Round  5:  3.15 ns per call (checksum: 12815518.4)
+Round  6:  3.25 ns per call (checksum: 12815518.4)
+Round  7:  3.18 ns per call (checksum: 12815518.4)
+Round  8:  3.21 ns per call (checksum: 12815518.4)
+Round  9:  3.26 ns per call (checksum: 12815518.4)
+Round 10:  3.24 ns per call (checksum: 12815518.4)
+
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchUnusedResult
+Round  1:  1.22 ns per call
+Round  2:  1.08 ns per call
+Round  3:  0.89 ns per call
+Round  4:  0.23 ns per call
+Round  5:  0.23 ns per call
+Round  6:  0.23 ns per call
+Round  7:  0.23 ns per call
+Round  8:  0.23 ns per call
+Round  9:  0.24 ns per call
+Round 10:  0.26 ns per call
+
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchTwoCandidates   # run 1
+Integer.toString(i):   6.2 ns per call in round 10 (checksum: 58888900)
+String.valueOf(i)  :   4.0 ns per call in round 10 (checksum: 58888900)
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchTwoCandidates reverse   # run 1
+String.valueOf(i)  :   5.9 ns per call in round 10 (checksum: 58888900)
+Integer.toString(i):   3.6 ns per call in round 10 (checksum: 58888900)
+
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchTwoCandidates   # run 2
+Integer.toString(i):   5.8 ns per call in round 10 (checksum: 58888900)
+String.valueOf(i)  :   3.8 ns per call in round 10 (checksum: 58888900)
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchTwoCandidates reverse   # run 2
+String.valueOf(i)  :   6.2 ns per call in round 10 (checksum: 58888900)
+Integer.toString(i):   4.3 ns per call in round 10 (checksum: 58888900)
+
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchTwoCandidates   # run 3
+Integer.toString(i):   5.9 ns per call in round 10 (checksum: 58888900)
+String.valueOf(i)  :   4.1 ns per call in round 10 (checksum: 58888900)
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.StopwatchTwoCandidates reverse   # run 3
+String.valueOf(i)  :   6.0 ns per call in round 10 (checksum: 58888900)
+Integer.toString(i):   4.0 ns per call in round 10 (checksum: 58888900)

@@ -1,6 +1,6 @@
 package eu.happycoders.jmh.stopwatch;
 
-/** Like {@link StopwatchRounds}, but nobody uses the strings the loop creates. */
+/** Like {@link StopwatchLogarithm}, but nobody uses the logarithms the loop calculates. */
 public class StopwatchUnusedResult {
 
   private static final int ROUNDS = 10;
@@ -9,12 +9,12 @@ public class StopwatchUnusedResult {
   void main() {
     for (int round = 1; round <= ROUNDS; round++) {
       long start = System.nanoTime();
-      for (int i = 0; i < CALLS; i++) {
-        Integer.toString(i);
+      for (int i = 1; i <= CALLS; i++) {
+        Math.log(i);
       }
       long time = System.nanoTime() - start;
 
-      System.out.printf("Round %2d: %5.1f ns per call%n", round, (double) time / CALLS);
+      System.out.printf("Round %2d: %5.2f ns per call%n", round, (double) time / CALLS);
     }
   }
 }

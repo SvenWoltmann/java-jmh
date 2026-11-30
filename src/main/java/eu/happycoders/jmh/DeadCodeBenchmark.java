@@ -12,7 +12,11 @@ import org.openjdk.jmh.annotations.State;
 import org.openjdk.jmh.annotations.Warmup;
 import org.openjdk.jmh.infra.Blackhole;
 
-/** The same conversion with its result dropped, returned, and handed to a {@code Blackhole}. */
+/**
+ * A result that is dropped, returned, or handed to a {@code Blackhole}: for a logarithm, which the
+ * JIT compiler removes completely when nobody uses it, and for the conversion to a string, of which
+ * it removes only a part.
+ */
 @BenchmarkMode(Mode.AverageTime)
 @OutputTimeUnit(TimeUnit.NANOSECONDS)
 @Fork(3)
@@ -24,17 +28,32 @@ public class DeadCodeBenchmark {
   private int number = 1_234_567;
 
   @Benchmark
-  public void resultDropped() {
+  public void logDropped() {
+    Math.log(number);
+  }
+
+  @Benchmark
+  public double logReturned() {
+    return Math.log(number);
+  }
+
+  @Benchmark
+  public void logConsumed(Blackhole blackhole) {
+    blackhole.consume(Math.log(number));
+  }
+
+  @Benchmark
+  public void intToStringDropped() {
     Integer.toString(number);
   }
 
   @Benchmark
-  public String resultReturned() {
+  public String intToStringReturned() {
     return Integer.toString(number);
   }
 
   @Benchmark
-  public void resultConsumed(Blackhole blackhole) {
+  public void intToStringConsumed(Blackhole blackhole) {
     blackhole.consume(Integer.toString(number));
   }
 }

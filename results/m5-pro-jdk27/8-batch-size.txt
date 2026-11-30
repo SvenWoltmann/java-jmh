@@ -1,0 +1,605 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: -Xms12g -Xmx12g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.jmh.BatchSizeBenchmark.addForOneSecond
+
+# Run progress: 0,00% complete, ETA 00:00:24
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 2,573 ns/op
+# Warmup Iteration   2: 2,336 ns/op
+# Warmup Iteration   3: 2,071 ns/op
+Iteration   1: 2,136 ns/op
+Iteration   2: 2,136 ns/op
+Iteration   3: 2,139 ns/op
+Iteration   4: 1,905 ns/op
+Iteration   5: 2,268 ns/op
+
+# Run progress: 32,72% complete, ETA 00:00:18
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 2,529 ns/op
+# Warmup Iteration   2: 2,343 ns/op
+# Warmup Iteration   3: 2,082 ns/op
+Iteration   1: 1,924 ns/op
+Iteration   2: 2,209 ns/op
+Iteration   3: 1,921 ns/op
+Iteration   4: 2,172 ns/op
+Iteration   5: 1,925 ns/op
+
+# Run progress: 65,44% complete, ETA 00:00:09
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 2,617 ns/op
+# Warmup Iteration   2: 1,893 ns/op
+# Warmup Iteration   3: 2,046 ns/op
+Iteration   1: 2,330 ns/op
+Iteration   2: 1,942 ns/op
+Iteration   3: 2,296 ns/op
+Iteration   4: 2,021 ns/op
+Iteration   5: 2,249 ns/op
+
+
+Result "eu.happycoders.jmh.BatchSizeBenchmark.addForOneSecond":
+  2,105 ±(99.9%) 0,163 ns/op [Average]
+  (min, avg, max) = (1,905, 2,105, 2,330), stdev = 0,152
+  CI (99.9%): [1,942, 2,268] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: -Xms12g -Xmx12g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 100 iterations, single-shot each, 10000 calls per op
+# Measurement: 50 iterations, single-shot each, 10000 calls per op
+# Timeout: 10 min per iteration
+# Threads: 1 thread
+# Benchmark mode: Single shot invocation time
+# Benchmark: eu.happycoders.jmh.BatchSizeBenchmark.addInBatches
+
+# Run progress: 98,16% complete, ETA 00:00:00
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 324416,000 ns/op
+# Warmup Iteration   2: 240333,000 ns/op
+# Warmup Iteration   3: 211542,000 ns/op
+# Warmup Iteration   4: 215333,000 ns/op
+# Warmup Iteration   5: 215417,000 ns/op
+# Warmup Iteration   6: 214209,000 ns/op
+# Warmup Iteration   7: 203416,000 ns/op
+# Warmup Iteration   8: 78209,000 ns/op
+# Warmup Iteration   9: 72416,000 ns/op
+# Warmup Iteration  10: 71209,000 ns/op
+# Warmup Iteration  11: 93959,000 ns/op
+# Warmup Iteration  12: 74708,000 ns/op
+# Warmup Iteration  13: 69417,000 ns/op
+# Warmup Iteration  14: 70125,000 ns/op
+# Warmup Iteration  15: 69584,000 ns/op
+# Warmup Iteration  16: 78084,000 ns/op
+# Warmup Iteration  17: 68625,000 ns/op
+# Warmup Iteration  18: 72708,000 ns/op
+# Warmup Iteration  19: 102917,000 ns/op
+# Warmup Iteration  20: 84917,000 ns/op
+# Warmup Iteration  21: 85750,000 ns/op
+# Warmup Iteration  22: 86500,000 ns/op
+# Warmup Iteration  23: 87792,000 ns/op
+# Warmup Iteration  24: 96541,000 ns/op
+# Warmup Iteration  25: 80625,000 ns/op
+# Warmup Iteration  26: 25500,000 ns/op
+# Warmup Iteration  27: 24416,000 ns/op
+# Warmup Iteration  28: 23292,000 ns/op
+# Warmup Iteration  29: 24042,000 ns/op
+# Warmup Iteration  30: 24125,000 ns/op
+# Warmup Iteration  31: 24042,000 ns/op
+# Warmup Iteration  32: 22875,000 ns/op
+# Warmup Iteration  33: 22625,000 ns/op
+# Warmup Iteration  34: 23167,000 ns/op
+# Warmup Iteration  35: 23708,000 ns/op
+# Warmup Iteration  36: 23625,000 ns/op
+# Warmup Iteration  37: 25375,000 ns/op
+# Warmup Iteration  38: 23834,000 ns/op
+# Warmup Iteration  39: 22958,000 ns/op
+# Warmup Iteration  40: 29917,000 ns/op
+# Warmup Iteration  41: 25500,000 ns/op
+# Warmup Iteration  42: 23417,000 ns/op
+# Warmup Iteration  43: 24083,000 ns/op
+# Warmup Iteration  44: 24334,000 ns/op
+# Warmup Iteration  45: 23916,000 ns/op
+# Warmup Iteration  46: 32042,000 ns/op
+# Warmup Iteration  47: 27458,000 ns/op
+# Warmup Iteration  48: 25208,000 ns/op
+# Warmup Iteration  49: 23709,000 ns/op
+# Warmup Iteration  50: 24250,000 ns/op
+# Warmup Iteration  51: 24834,000 ns/op
+# Warmup Iteration  52: 23917,000 ns/op
+# Warmup Iteration  53: 24042,000 ns/op
+# Warmup Iteration  54: 23292,000 ns/op
+# Warmup Iteration  55: 24416,000 ns/op
+# Warmup Iteration  56: 25209,000 ns/op
+# Warmup Iteration  57: 85250,000 ns/op
+# Warmup Iteration  58: 24250,000 ns/op
+# Warmup Iteration  59: 23958,000 ns/op
+# Warmup Iteration  60: 23334,000 ns/op
+# Warmup Iteration  61: 28791,000 ns/op
+# Warmup Iteration  62: 24625,000 ns/op
+# Warmup Iteration  63: 23125,000 ns/op
+# Warmup Iteration  64: 48500,000 ns/op
+# Warmup Iteration  65: 25084,000 ns/op
+# Warmup Iteration  66: 24334,000 ns/op
+# Warmup Iteration  67: 24459,000 ns/op
+# Warmup Iteration  68: 23334,000 ns/op
+# Warmup Iteration  69: 24041,000 ns/op
+# Warmup Iteration  70: 23750,000 ns/op
+# Warmup Iteration  71: 24458,000 ns/op
+# Warmup Iteration  72: 22917,000 ns/op
+# Warmup Iteration  73: 23375,000 ns/op
+# Warmup Iteration  74: 30167,000 ns/op
+# Warmup Iteration  75: 23958,000 ns/op
+# Warmup Iteration  76: 24333,000 ns/op
+# Warmup Iteration  77: 23792,000 ns/op
+# Warmup Iteration  78: 23625,000 ns/op
+# Warmup Iteration  79: 26041,000 ns/op
+# Warmup Iteration  80: 41792,000 ns/op
+# Warmup Iteration  81: 24750,000 ns/op
+# Warmup Iteration  82: 24500,000 ns/op
+# Warmup Iteration  83: 22833,000 ns/op
+# Warmup Iteration  84: 23708,000 ns/op
+# Warmup Iteration  85: 24000,000 ns/op
+# Warmup Iteration  86: 31750,000 ns/op
+# Warmup Iteration  87: 24875,000 ns/op
+# Warmup Iteration  88: 22834,000 ns/op
+# Warmup Iteration  89: 26958,000 ns/op
+# Warmup Iteration  90: 24417,000 ns/op
+# Warmup Iteration  91: 33083,000 ns/op
+# Warmup Iteration  92: 23750,000 ns/op
+# Warmup Iteration  93: 24000,000 ns/op
+# Warmup Iteration  94: 23416,000 ns/op
+# Warmup Iteration  95: 22584,000 ns/op
+# Warmup Iteration  96: 23709,000 ns/op
+# Warmup Iteration  97: 31334,000 ns/op
+# Warmup Iteration  98: 27500,000 ns/op
+# Warmup Iteration  99: 23292,000 ns/op
+# Warmup Iteration 100: 23417,000 ns/op
+Iteration   1: 23708,000 ns/op
+Iteration   2: 23000,000 ns/op
+Iteration   3: 28625,000 ns/op
+Iteration   4: 24916,000 ns/op
+Iteration   5: 24917,000 ns/op
+Iteration   6: 24000,000 ns/op
+Iteration   7: 23833,000 ns/op
+Iteration   8: 23167,000 ns/op
+Iteration   9: 22792,000 ns/op
+Iteration  10: 23292,000 ns/op
+Iteration  11: 23417,000 ns/op
+Iteration  12: 25083,000 ns/op
+Iteration  13: 28708,000 ns/op
+Iteration  14: 43458,000 ns/op
+Iteration  15: 39625,000 ns/op
+Iteration  16: 29708,000 ns/op
+Iteration  17: 23667,000 ns/op
+Iteration  18: 28416,000 ns/op
+Iteration  19: 24125,000 ns/op
+Iteration  20: 31041,000 ns/op
+Iteration  21: 24208,000 ns/op
+Iteration  22: 22500,000 ns/op
+Iteration  23: 42584,000 ns/op
+Iteration  24: 25083,000 ns/op
+Iteration  25: 24041,000 ns/op
+Iteration  26: 24084,000 ns/op
+Iteration  27: 23917,000 ns/op
+Iteration  28: 23542,000 ns/op
+Iteration  29: 24000,000 ns/op
+Iteration  30: 26208,000 ns/op
+Iteration  31: 27750,000 ns/op
+Iteration  32: 23250,000 ns/op
+Iteration  33: 23750,000 ns/op
+Iteration  34: 29250,000 ns/op
+Iteration  35: 23875,000 ns/op
+Iteration  36: 24792,000 ns/op
+Iteration  37: 23417,000 ns/op
+Iteration  38: 24667,000 ns/op
+Iteration  39: 24209,000 ns/op
+Iteration  40: 23208,000 ns/op
+Iteration  41: 23625,000 ns/op
+Iteration  42: 24542,000 ns/op
+Iteration  43: 24042,000 ns/op
+Iteration  44: 24208,000 ns/op
+Iteration  45: 23542,000 ns/op
+Iteration  46: 28459,000 ns/op
+Iteration  47: 23208,000 ns/op
+Iteration  48: 24500,000 ns/op
+Iteration  49: 28667,000 ns/op
+Iteration  50: 23666,000 ns/op
+
+# Run progress: 98,77% complete, ETA 00:00:00
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 385666,000 ns/op
+# Warmup Iteration   2: 260958,000 ns/op
+# Warmup Iteration   3: 214750,000 ns/op
+# Warmup Iteration   4: 216250,000 ns/op
+# Warmup Iteration   5: 216375,000 ns/op
+# Warmup Iteration   6: 213125,000 ns/op
+# Warmup Iteration   7: 210375,000 ns/op
+# Warmup Iteration   8: 106500,000 ns/op
+# Warmup Iteration   9: 69000,000 ns/op
+# Warmup Iteration  10: 71541,000 ns/op
+# Warmup Iteration  11: 85042,000 ns/op
+# Warmup Iteration  12: 70458,000 ns/op
+# Warmup Iteration  13: 108750,000 ns/op
+# Warmup Iteration  14: 72916,000 ns/op
+# Warmup Iteration  15: 72125,000 ns/op
+# Warmup Iteration  16: 71000,000 ns/op
+# Warmup Iteration  17: 95875,000 ns/op
+# Warmup Iteration  18: 92625,000 ns/op
+# Warmup Iteration  19: 97625,000 ns/op
+# Warmup Iteration  20: 94000,000 ns/op
+# Warmup Iteration  21: 102792,000 ns/op
+# Warmup Iteration  22: 87500,000 ns/op
+# Warmup Iteration  23: 84584,000 ns/op
+# Warmup Iteration  24: 88875,000 ns/op
+# Warmup Iteration  25: 89916,000 ns/op
+# Warmup Iteration  26: 89834,000 ns/op
+# Warmup Iteration  27: 28083,000 ns/op
+# Warmup Iteration  28: 24166,000 ns/op
+# Warmup Iteration  29: 26750,000 ns/op
+# Warmup Iteration  30: 25417,000 ns/op
+# Warmup Iteration  31: 23833,000 ns/op
+# Warmup Iteration  32: 24292,000 ns/op
+# Warmup Iteration  33: 24083,000 ns/op
+# Warmup Iteration  34: 28916,000 ns/op
+# Warmup Iteration  35: 26708,000 ns/op
+# Warmup Iteration  36: 24416,000 ns/op
+# Warmup Iteration  37: 26042,000 ns/op
+# Warmup Iteration  38: 24666,000 ns/op
+# Warmup Iteration  39: 24292,000 ns/op
+# Warmup Iteration  40: 24125,000 ns/op
+# Warmup Iteration  41: 25083,000 ns/op
+# Warmup Iteration  42: 25167,000 ns/op
+# Warmup Iteration  43: 25250,000 ns/op
+# Warmup Iteration  44: 25125,000 ns/op
+# Warmup Iteration  45: 25708,000 ns/op
+# Warmup Iteration  46: 23708,000 ns/op
+# Warmup Iteration  47: 32125,000 ns/op
+# Warmup Iteration  48: 29666,000 ns/op
+# Warmup Iteration  49: 24209,000 ns/op
+# Warmup Iteration  50: 24458,000 ns/op
+# Warmup Iteration  51: 41291,000 ns/op
+# Warmup Iteration  52: 25791,000 ns/op
+# Warmup Iteration  53: 23667,000 ns/op
+# Warmup Iteration  54: 25333,000 ns/op
+# Warmup Iteration  55: 25166,000 ns/op
+# Warmup Iteration  56: 25167,000 ns/op
+# Warmup Iteration  57: 24541,000 ns/op
+# Warmup Iteration  58: 36083,000 ns/op
+# Warmup Iteration  59: 23416,000 ns/op
+# Warmup Iteration  60: 24791,000 ns/op
+# Warmup Iteration  61: 23375,000 ns/op
+# Warmup Iteration  62: 25333,000 ns/op
+# Warmup Iteration  63: 30667,000 ns/op
+# Warmup Iteration  64: 30625,000 ns/op
+# Warmup Iteration  65: 33541,000 ns/op
+# Warmup Iteration  66: 25792,000 ns/op
+# Warmup Iteration  67: 25875,000 ns/op
+# Warmup Iteration  68: 25375,000 ns/op
+# Warmup Iteration  69: 25208,000 ns/op
+# Warmup Iteration  70: 88625,000 ns/op
+# Warmup Iteration  71: 27042,000 ns/op
+# Warmup Iteration  72: 48708,000 ns/op
+# Warmup Iteration  73: 29708,000 ns/op
+# Warmup Iteration  74: 53833,000 ns/op
+# Warmup Iteration  75: 25208,000 ns/op
+# Warmup Iteration  76: 29584,000 ns/op
+# Warmup Iteration  77: 25250,000 ns/op
+# Warmup Iteration  78: 42292,000 ns/op
+# Warmup Iteration  79: 26708,000 ns/op
+# Warmup Iteration  80: 26166,000 ns/op
+# Warmup Iteration  81: 28542,000 ns/op
+# Warmup Iteration  82: 25375,000 ns/op
+# Warmup Iteration  83: 29625,000 ns/op
+# Warmup Iteration  84: 40167,000 ns/op
+# Warmup Iteration  85: 30208,000 ns/op
+# Warmup Iteration  86: 27917,000 ns/op
+# Warmup Iteration  87: 28459,000 ns/op
+# Warmup Iteration  88: 25000,000 ns/op
+# Warmup Iteration  89: 50125,000 ns/op
+# Warmup Iteration  90: 39084,000 ns/op
+# Warmup Iteration  91: 26666,000 ns/op
+# Warmup Iteration  92: 24084,000 ns/op
+# Warmup Iteration  93: 29333,000 ns/op
+# Warmup Iteration  94: 23834,000 ns/op
+# Warmup Iteration  95: 24125,000 ns/op
+# Warmup Iteration  96: 25084,000 ns/op
+# Warmup Iteration  97: 26167,000 ns/op
+# Warmup Iteration  98: 23750,000 ns/op
+# Warmup Iteration  99: 44333,000 ns/op
+# Warmup Iteration 100: 23583,000 ns/op
+Iteration   1: 23042,000 ns/op
+Iteration   2: 23583,000 ns/op
+Iteration   3: 25833,000 ns/op
+Iteration   4: 24959,000 ns/op
+Iteration   5: 25708,000 ns/op
+Iteration   6: 23792,000 ns/op
+Iteration   7: 49209,000 ns/op
+Iteration   8: 25459,000 ns/op
+Iteration   9: 29333,000 ns/op
+Iteration  10: 24708,000 ns/op
+Iteration  11: 23459,000 ns/op
+Iteration  12: 26667,000 ns/op
+Iteration  13: 40333,000 ns/op
+Iteration  14: 24500,000 ns/op
+Iteration  15: 24292,000 ns/op
+Iteration  16: 24459,000 ns/op
+Iteration  17: 30417,000 ns/op
+Iteration  18: 29625,000 ns/op
+Iteration  19: 29750,000 ns/op
+Iteration  20: 28042,000 ns/op
+Iteration  21: 24417,000 ns/op
+Iteration  22: 25166,000 ns/op
+Iteration  23: 33541,000 ns/op
+Iteration  24: 26042,000 ns/op
+Iteration  25: 25250,000 ns/op
+Iteration  26: 24875,000 ns/op
+Iteration  27: 22958,000 ns/op
+Iteration  28: 25542,000 ns/op
+Iteration  29: 26500,000 ns/op
+Iteration  30: 26167,000 ns/op
+Iteration  31: 26834,000 ns/op
+Iteration  32: 44791,000 ns/op
+Iteration  33: 25083,000 ns/op
+Iteration  34: 25916,000 ns/op
+Iteration  35: 24333,000 ns/op
+Iteration  36: 51292,000 ns/op
+Iteration  37: 24958,000 ns/op
+Iteration  38: 25208,000 ns/op
+Iteration  39: 25250,000 ns/op
+Iteration  40: 24792,000 ns/op
+Iteration  41: 23667,000 ns/op
+Iteration  42: 24333,000 ns/op
+Iteration  43: 26333,000 ns/op
+Iteration  44: 34583,000 ns/op
+Iteration  45: 40541,000 ns/op
+Iteration  46: 30375,000 ns/op
+Iteration  47: 24042,000 ns/op
+Iteration  48: 27292,000 ns/op
+Iteration  49: 25250,000 ns/op
+Iteration  50: 23709,000 ns/op
+
+# Run progress: 99,39% complete, ETA 00:00:00
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 361250,000 ns/op
+# Warmup Iteration   2: 216959,000 ns/op
+# Warmup Iteration   3: 209459,000 ns/op
+# Warmup Iteration   4: 230250,000 ns/op
+# Warmup Iteration   5: 206959,000 ns/op
+# Warmup Iteration   6: 216917,000 ns/op
+# Warmup Iteration   7: 215167,000 ns/op
+# Warmup Iteration   8: 86500,000 ns/op
+# Warmup Iteration   9: 75875,000 ns/op
+# Warmup Iteration  10: 73125,000 ns/op
+# Warmup Iteration  11: 93542,000 ns/op
+# Warmup Iteration  12: 70625,000 ns/op
+# Warmup Iteration  13: 75209,000 ns/op
+# Warmup Iteration  14: 75375,000 ns/op
+# Warmup Iteration  15: 72583,000 ns/op
+# Warmup Iteration  16: 76750,000 ns/op
+# Warmup Iteration  17: 78708,000 ns/op
+# Warmup Iteration  18: 81583,000 ns/op
+# Warmup Iteration  19: 74583,000 ns/op
+# Warmup Iteration  20: 86250,000 ns/op
+# Warmup Iteration  21: 86916,000 ns/op
+# Warmup Iteration  22: 85458,000 ns/op
+# Warmup Iteration  23: 79834,000 ns/op
+# Warmup Iteration  24: 82500,000 ns/op
+# Warmup Iteration  25: 82583,000 ns/op
+# Warmup Iteration  26: 81583,000 ns/op
+# Warmup Iteration  27: 25792,000 ns/op
+# Warmup Iteration  28: 48167,000 ns/op
+# Warmup Iteration  29: 24292,000 ns/op
+# Warmup Iteration  30: 24041,000 ns/op
+# Warmup Iteration  31: 25083,000 ns/op
+# Warmup Iteration  32: 25000,000 ns/op
+# Warmup Iteration  33: 27667,000 ns/op
+# Warmup Iteration  34: 22792,000 ns/op
+# Warmup Iteration  35: 27542,000 ns/op
+# Warmup Iteration  36: 26875,000 ns/op
+# Warmup Iteration  37: 24375,000 ns/op
+# Warmup Iteration  38: 24083,000 ns/op
+# Warmup Iteration  39: 22375,000 ns/op
+# Warmup Iteration  40: 49125,000 ns/op
+# Warmup Iteration  41: 27000,000 ns/op
+# Warmup Iteration  42: 22542,000 ns/op
+# Warmup Iteration  43: 36458,000 ns/op
+# Warmup Iteration  44: 45833,000 ns/op
+# Warmup Iteration  45: 23500,000 ns/op
+# Warmup Iteration  46: 25709,000 ns/op
+# Warmup Iteration  47: 30166,000 ns/op
+# Warmup Iteration  48: 27042,000 ns/op
+# Warmup Iteration  49: 28958,000 ns/op
+# Warmup Iteration  50: 26959,000 ns/op
+# Warmup Iteration  51: 22500,000 ns/op
+# Warmup Iteration  52: 24959,000 ns/op
+# Warmup Iteration  53: 29375,000 ns/op
+# Warmup Iteration  54: 24042,000 ns/op
+# Warmup Iteration  55: 25542,000 ns/op
+# Warmup Iteration  56: 32542,000 ns/op
+# Warmup Iteration  57: 27834,000 ns/op
+# Warmup Iteration  58: 24666,000 ns/op
+# Warmup Iteration  59: 24917,000 ns/op
+# Warmup Iteration  60: 27083,000 ns/op
+# Warmup Iteration  61: 56625,000 ns/op
+# Warmup Iteration  62: 27084,000 ns/op
+# Warmup Iteration  63: 25459,000 ns/op
+# Warmup Iteration  64: 26833,000 ns/op
+# Warmup Iteration  65: 31750,000 ns/op
+# Warmup Iteration  66: 27834,000 ns/op
+# Warmup Iteration  67: 24000,000 ns/op
+# Warmup Iteration  68: 25459,000 ns/op
+# Warmup Iteration  69: 24083,000 ns/op
+# Warmup Iteration  70: 23334,000 ns/op
+# Warmup Iteration  71: 25083,000 ns/op
+# Warmup Iteration  72: 24584,000 ns/op
+# Warmup Iteration  73: 24583,000 ns/op
+# Warmup Iteration  74: 25083,000 ns/op
+# Warmup Iteration  75: 25042,000 ns/op
+# Warmup Iteration  76: 24417,000 ns/op
+# Warmup Iteration  77: 23541,000 ns/op
+# Warmup Iteration  78: 25250,000 ns/op
+# Warmup Iteration  79: 26417,000 ns/op
+# Warmup Iteration  80: 24625,000 ns/op
+# Warmup Iteration  81: 30167,000 ns/op
+# Warmup Iteration  82: 25000,000 ns/op
+# Warmup Iteration  83: 25416,000 ns/op
+# Warmup Iteration  84: 23750,000 ns/op
+# Warmup Iteration  85: 29708,000 ns/op
+# Warmup Iteration  86: 25959,000 ns/op
+# Warmup Iteration  87: 25625,000 ns/op
+# Warmup Iteration  88: 28375,000 ns/op
+# Warmup Iteration  89: 29292,000 ns/op
+# Warmup Iteration  90: 23417,000 ns/op
+# Warmup Iteration  91: 24417,000 ns/op
+# Warmup Iteration  92: 24167,000 ns/op
+# Warmup Iteration  93: 23334,000 ns/op
+# Warmup Iteration  94: 34250,000 ns/op
+# Warmup Iteration  95: 24375,000 ns/op
+# Warmup Iteration  96: 24208,000 ns/op
+# Warmup Iteration  97: 25792,000 ns/op
+# Warmup Iteration  98: 23125,000 ns/op
+# Warmup Iteration  99: 23875,000 ns/op
+# Warmup Iteration 100: 23500,000 ns/op
+Iteration   1: 27708,000 ns/op
+Iteration   2: 23417,000 ns/op
+Iteration   3: 23292,000 ns/op
+Iteration   4: 25500,000 ns/op
+Iteration   5: 34459,000 ns/op
+Iteration   6: 26125,000 ns/op
+Iteration   7: 25208,000 ns/op
+Iteration   8: 26584,000 ns/op
+Iteration   9: 25334,000 ns/op
+Iteration  10: 25416,000 ns/op
+Iteration  11: 23541,000 ns/op
+Iteration  12: 27000,000 ns/op
+Iteration  13: 24667,000 ns/op
+Iteration  14: 32208,000 ns/op
+Iteration  15: 27750,000 ns/op
+Iteration  16: 28916,000 ns/op
+Iteration  17: 25292,000 ns/op
+Iteration  18: 26791,000 ns/op
+Iteration  19: 26125,000 ns/op
+Iteration  20: 30917,000 ns/op
+Iteration  21: 29750,000 ns/op
+Iteration  22: 25625,000 ns/op
+Iteration  23: 27625,000 ns/op
+Iteration  24: 25583,000 ns/op
+Iteration  25: 34916,000 ns/op
+Iteration  26: 25750,000 ns/op
+Iteration  27: 25792,000 ns/op
+Iteration  28: 25125,000 ns/op
+Iteration  29: 28458,000 ns/op
+Iteration  30: 30208,000 ns/op
+Iteration  31: 32000,000 ns/op
+Iteration  32: 28375,000 ns/op
+Iteration  33: 24750,000 ns/op
+Iteration  34: 23042,000 ns/op
+Iteration  35: 24166,000 ns/op
+Iteration  36: 25417,000 ns/op
+Iteration  37: 41458,000 ns/op
+Iteration  38: 24375,000 ns/op
+Iteration  39: 24084,000 ns/op
+Iteration  40: 25750,000 ns/op
+Iteration  41: 24084,000 ns/op
+Iteration  42: 24125,000 ns/op
+Iteration  43: 23084,000 ns/op
+Iteration  44: 22834,000 ns/op
+Iteration  45: 29208,000 ns/op
+Iteration  46: 23667,000 ns/op
+Iteration  47: 36750,000 ns/op
+Iteration  48: 23250,000 ns/op
+Iteration  49: 22667,000 ns/op
+Iteration  50: 24875,000 ns/op
+
+
+Result "eu.happycoders.jmh.BatchSizeBenchmark.addInBatches":
+  N = 150
+  mean =  26903,633 ±(99.9%) 1406,336 ns/op
+
+  Histogram, ns/op:
+    [20000,000, 22500,000) = 0 
+    [22500,000, 25000,000) = 71 
+    [25000,000, 27500,000) = 38 
+    [27500,000, 30000,000) = 20 
+    [30000,000, 32500,000) = 7 
+    [32500,000, 35000,000) = 4 
+    [35000,000, 37500,000) = 1 
+    [37500,000, 40000,000) = 1 
+    [40000,000, 42500,000) = 3 
+    [42500,000, 45000,000) = 3 
+    [45000,000, 47500,000) = 0 
+    [47500,000, 50000,000) = 1 
+    [50000,000, 52500,000) = 1 
+    [52500,000, 55000,000) = 0 
+    [55000,000, 57500,000) = 0 
+
+  Percentiles, ns/op:
+      p(0,0000) =  22500,000 ns/op
+     p(50,0000) =  25145,500 ns/op
+     p(90,0000) =  32187,200 ns/op
+     p(95,0000) =  40426,600 ns/op
+     p(99,0000) =  50229,670 ns/op
+     p(99,9000) =  51292,000 ns/op
+     p(99,9900) =  51292,000 ns/op
+     p(99,9990) =  51292,000 ns/op
+     p(99,9999) =  51292,000 ns/op
+    p(100,0000) =  51292,000 ns/op
+
+
+# Run complete. Total time: 00:00:27
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                           Mode  Cnt      Score      Error  Units
+BatchSizeBenchmark.addForOneSecond  avgt   15      2,105 ±    0,163  ns/op
+BatchSizeBenchmark.addInBatches       ss  150  26903,633 ± 1406,336  ns/op
+
+Benchmark result is saved to results/m5-pro-jdk27/8-batch-size.json

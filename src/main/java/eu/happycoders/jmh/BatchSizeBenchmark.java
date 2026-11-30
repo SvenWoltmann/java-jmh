@@ -22,7 +22,7 @@ import org.openjdk.jmh.annotations.Warmup;
 @OutputTimeUnit(TimeUnit.NANOSECONDS)
 @Fork(
     value = 3,
-    jvmArgsAppend = {"-Xms4g", "-Xmx4g"})
+    jvmArgsAppend = {"-Xms12g", "-Xmx12g"})
 @State(Scope.Thread)
 public class BatchSizeBenchmark {
 
@@ -45,8 +45,8 @@ public class BatchSizeBenchmark {
 
   @Benchmark
   @BenchmarkMode(Mode.SingleShotTime)
-  @Warmup(iterations = 20, batchSize = BATCH_SIZE)
-  @Measurement(iterations = 20, batchSize = BATCH_SIZE)
+  @Warmup(iterations = 100, batchSize = BATCH_SIZE)
+  @Measurement(iterations = 50, batchSize = BATCH_SIZE)
   public boolean addInBatches() {
     return list.add(42);
   }

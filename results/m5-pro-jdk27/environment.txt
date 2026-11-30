@@ -1,0 +1,9 @@
+Mon Nov 30 10:52:21 CET 2026
+Now drawing from 'AC Power'
+openjdk version "27" 2026-09-15
+OpenJDK Runtime Environment (build 27+35-2325)
+OpenJDK 64-Bit Server VM (build 27+35-2325, mixed mode, sharing)
+Apple M5 Pro
+ProductName:		macOS ProductVersion:		27.2.1 BuildVersion:		26B131 
+Now drawing from 'AC Power'
+Mon Nov 30 11:18:48 CET 2026

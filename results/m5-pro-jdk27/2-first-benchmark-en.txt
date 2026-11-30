@@ -1,0 +1,126 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: -Duser.language=en -Duser.country=US
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: eu.happycoders.jmh.IntToStringBenchmark.intToString
+
+# Run progress: 0.00% complete, ETA 00:08:20
+# Fork: 1 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 208964829.419 ops/s
+# Warmup Iteration   2: 212107230.365 ops/s
+# Warmup Iteration   3: 214674537.511 ops/s
+# Warmup Iteration   4: 214357099.829 ops/s
+# Warmup Iteration   5: 214688693.797 ops/s
+Iteration   1: 215045665.645 ops/s
+Iteration   2: 216309728.774 ops/s
+Iteration   3: 216309568.686 ops/s
+Iteration   4: 216294473.246 ops/s
+Iteration   5: 216967249.159 ops/s
+
+# Run progress: 20.00% complete, ETA 00:06:40
+# Fork: 2 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 208349551.758 ops/s
+# Warmup Iteration   2: 216307017.177 ops/s
+# Warmup Iteration   3: 217658589.006 ops/s
+# Warmup Iteration   4: 216859330.155 ops/s
+# Warmup Iteration   5: 216890847.500 ops/s
+Iteration   1: 217319600.757 ops/s
+Iteration   2: 217084153.889 ops/s
+Iteration   3: 217447879.531 ops/s
+Iteration   4: 216779292.160 ops/s
+Iteration   5: 215548125.160 ops/s
+
+# Run progress: 40.00% complete, ETA 00:05:00
+# Fork: 3 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 211885090.192 ops/s
+# Warmup Iteration   2: 214395292.773 ops/s
+# Warmup Iteration   3: 216827179.709 ops/s
+# Warmup Iteration   4: 216550713.896 ops/s
+# Warmup Iteration   5: 216844218.409 ops/s
+Iteration   1: 216542109.493 ops/s
+Iteration   2: 216852154.126 ops/s
+Iteration   3: 216791962.984 ops/s
+Iteration   4: 217004783.450 ops/s
+Iteration   5: 217192390.451 ops/s
+
+# Run progress: 60.00% complete, ETA 00:03:20
+# Fork: 4 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 213113764.163 ops/s
+# Warmup Iteration   2: 215087419.368 ops/s
+# Warmup Iteration   3: 217420983.770 ops/s
+# Warmup Iteration   4: 218296272.547 ops/s
+# Warmup Iteration   5: 215009238.243 ops/s
+Iteration   1: 217677105.870 ops/s
+Iteration   2: 217500907.796 ops/s
+Iteration   3: 217428687.333 ops/s
+Iteration   4: 217762208.838 ops/s
+Iteration   5: 217634692.060 ops/s
+
+# Run progress: 80.00% complete, ETA 00:01:40
+# Fork: 5 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 210986576.821 ops/s
+# Warmup Iteration   2: 214191297.111 ops/s
+# Warmup Iteration   3: 215327245.290 ops/s
+# Warmup Iteration   4: 214747245.564 ops/s
+# Warmup Iteration   5: 214626517.262 ops/s
+Iteration   1: 214044963.402 ops/s
+Iteration   2: 214857821.955 ops/s
+Iteration   3: 214739771.234 ops/s
+Iteration   4: 214804245.593 ops/s
+Iteration   5: 214531052.423 ops/s
+
+
+Result "eu.happycoders.jmh.IntToStringBenchmark.intToString":
+  216418823.761 ±(99.9%) 848994.561 ops/s [Average]
+  (min, avg, max) = (214044963.402, 216418823.761, 217762208.838), stdev = 1133383.449
+  CI (99.9%): [215569829.199, 217267818.322] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:08:20
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                          Mode  Cnt          Score        Error  Units
+IntToStringBenchmark.intToString  thrpt   25  216418823.761 ± 848994.561  ops/s
+
+Benchmark result is saved to /Users/sven/Projects/HappyCoders/git-articles/java-jmh/results/m5-pro-jdk27/2-first-benchmark-en.json

@@ -1,9 +1,9 @@
 package eu.happycoders.jmh.stopwatch;
 
-/** Repeats the measurement of {@link Stopwatch} ten times in the same JVM. */
+/** Repeats the measurement of {@link Stopwatch} thirty times in the same JVM. */
 public class StopwatchRounds {
 
-  private static final int ROUNDS = 10;
+  private static final int ROUNDS = 30;
   private static final int CALLS = 1_000_000;
 
   void main() {
