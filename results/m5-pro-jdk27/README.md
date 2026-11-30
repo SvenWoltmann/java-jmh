@@ -16,8 +16,11 @@ Each JMH run has its log (`.txt`) and its result file (`.json`). The logs use th
 | `5-loop` | `LoopBenchmark` | one number per call 5.852 ns, loop in the method 5.615 ns per number |
 | `6-sorted-data` | `SortedDataBenchmark` | 1,024 elements: sorted 176 ns, shuffled 262 ns; 1,048,576 elements: sorted 183,608 ns, shuffled 1,807,468 ns (each for the whole array) |
 | `6-single-type` | `SingleTypeBenchmark` | only `Integer` 4.357 ns, only `Long` 4.288 ns, only `Short` 4.301 ns, mixed 6.344 ns |
+| `6-benchmark-runner` | `BenchmarkRunner` (`main()` with `OptionsBuilder`, one fork) | 208,736,529 ± 5,480,719 ops/s |
 | `7-prof-gc` | `IntToStringBenchmark` with `-prof gc -f 1` | 48 bytes per call (`gc.alloc.rate.norm`) |
 | `8-batch-size` | `BatchSizeBenchmark` | one second per iteration 2.105 ns per call; batches of 10,000: 26,904 ns per batch |
+| `8-batch-size-4g-heap` | `BatchSizeBenchmark.addForOneSecond` with `-f 1 -jvmArgsAppend "-Xms4g -Xmx4g"` | `OutOfMemoryError` in measurement iteration 2 |
+| `13-read-write` | `ReadWriteBenchmark`, three readers and one writer | group 2.493 ns, `increment` 4.782 ns, `read` 1.730 ns |
 
 ## The stopwatch programs
 
