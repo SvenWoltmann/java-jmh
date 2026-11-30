@@ -1,0 +1,273 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.jmh.DeadCodeBenchmark.intToStringConsumed
+
+# Run progress: 0,00% complete, ETA 00:00:24
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5,412 ns/op
+# Warmup Iteration   2: 4,865 ns/op
+# Warmup Iteration   3: 4,789 ns/op
+Iteration   1: 4,804 ns/op
+                 gc.alloc.rate:      9527,923 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           19,000 counts
+                 gc.time:            10,000 ms
+
+Iteration   2: 4,743 ns/op
+                 gc.alloc.rate:      9649,979 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           19,000 counts
+                 gc.time:            10,000 ms
+
+Iteration   3: 4,654 ns/op
+                 gc.alloc.rate:      9833,934 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           20,000 counts
+                 gc.time:            9,000 ms
+
+Iteration   4: 4,620 ns/op
+                 gc.alloc.rate:      9906,733 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           20,000 counts
+                 gc.time:            9,000 ms
+
+Iteration   5: 4,632 ns/op
+                 gc.alloc.rate:      9881,406 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           19,000 counts
+                 gc.time:            9,000 ms
+
+
+
+Result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringConsumed":
+  4,691 ±(99.9%) 0,306 ns/op [Average]
+  (min, avg, max) = (4,620, 4,691, 4,804), stdev = 0,079
+  CI (99.9%): [4,385, 4,997] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringConsumed:gc.alloc.rate":
+  9759,995 ±(99.9%) 631,847 MB/sec [Average]
+  (min, avg, max) = (9527,923, 9759,995, 9906,733), stdev = 164,089
+  CI (99.9%): [9128,147, 10391,842] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringConsumed:gc.alloc.rate.norm":
+  48,000 ±(99.9%) 0,001 B/op [Average]
+  (min, avg, max) = (48,000, 48,000, 48,000), stdev = 0,001
+  CI (99.9%): [48,000, 48,000] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringConsumed:gc.count":
+  97,000 ±(99.9%) 0,001 counts [Sum]
+  (min, avg, max) = (19,000, 19,400, 20,000), stdev = 0,548
+  CI (99.9%): [97,000, 97,000] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringConsumed:gc.time":
+  47,000 ±(99.9%) 0,001 ms [Sum]
+  (min, avg, max) = (9,000, 9,400, 10,000), stdev = 0,548
+  CI (99.9%): [47,000, 47,000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.jmh.DeadCodeBenchmark.intToStringDropped
+
+# Run progress: 33,33% complete, ETA 00:00:16
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3,920 ns/op
+# Warmup Iteration   2: 3,600 ns/op
+# Warmup Iteration   3: 3,712 ns/op
+Iteration   1: 3,628 ns/op
+                 gc.alloc.rate:      6308,499 MB/sec
+                 gc.alloc.rate.norm: 24,000 B/op
+                 gc.count:           13,000 counts
+                 gc.time:            7,000 ms
+
+Iteration   2: 3,616 ns/op
+                 gc.alloc.rate:      6328,744 MB/sec
+                 gc.alloc.rate.norm: 24,000 B/op
+                 gc.count:           14,000 counts
+                 gc.time:            7,000 ms
+
+Iteration   3: 3,608 ns/op
+                 gc.alloc.rate:      6343,363 MB/sec
+                 gc.alloc.rate.norm: 24,000 B/op
+                 gc.count:           14,000 counts
+                 gc.time:            7,000 ms
+
+Iteration   4: 3,627 ns/op
+                 gc.alloc.rate:      6310,094 MB/sec
+                 gc.alloc.rate.norm: 24,000 B/op
+                 gc.count:           15,000 counts
+                 gc.time:            7,000 ms
+
+Iteration   5: 3,670 ns/op
+                 gc.alloc.rate:      6235,008 MB/sec
+                 gc.alloc.rate.norm: 24,000 B/op
+                 gc.count:           14,000 counts
+                 gc.time:            7,000 ms
+
+
+
+Result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringDropped":
+  3,630 ±(99.9%) 0,093 ns/op [Average]
+  (min, avg, max) = (3,608, 3,630, 3,670), stdev = 0,024
+  CI (99.9%): [3,537, 3,723] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringDropped:gc.alloc.rate":
+  6305,142 ±(99.9%) 160,767 MB/sec [Average]
+  (min, avg, max) = (6235,008, 6305,142, 6343,363), stdev = 41,751
+  CI (99.9%): [6144,374, 6465,909] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringDropped:gc.alloc.rate.norm":
+  24,000 ±(99.9%) 0,001 B/op [Average]
+  (min, avg, max) = (24,000, 24,000, 24,000), stdev = 0,001
+  CI (99.9%): [24,000, 24,000] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringDropped:gc.count":
+  70,000 ±(99.9%) 0,001 counts [Sum]
+  (min, avg, max) = (13,000, 14,000, 15,000), stdev = 0,707
+  CI (99.9%): [70,000, 70,000] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringDropped:gc.time":
+  35,000 ±(99.9%) 0,001 ms [Sum]
+  (min, avg, max) = (7,000, 7,000, 7,000), stdev = 0,001
+  CI (99.9%): [35,000, 35,000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.jmh.DeadCodeBenchmark.intToStringReturned
+
+# Run progress: 66,67% complete, ETA 00:00:08
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5,460 ns/op
+# Warmup Iteration   2: 4,762 ns/op
+# Warmup Iteration   3: 4,821 ns/op
+Iteration   1: 4,785 ns/op
+                 gc.alloc.rate:      9564,967 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           19,000 counts
+                 gc.time:            10,000 ms
+
+Iteration   2: 4,759 ns/op
+                 gc.alloc.rate:      9618,690 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           20,000 counts
+                 gc.time:            10,000 ms
+
+Iteration   3: 4,796 ns/op
+                 gc.alloc.rate:      9543,777 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           19,000 counts
+                 gc.time:            10,000 ms
+
+Iteration   4: 4,752 ns/op
+                 gc.alloc.rate:      9631,832 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           19,000 counts
+                 gc.time:            9,000 ms
+
+Iteration   5: 4,842 ns/op
+                 gc.alloc.rate:      9453,661 MB/sec
+                 gc.alloc.rate.norm: 48,000 B/op
+                 gc.count:           18,000 counts
+                 gc.time:            9,000 ms
+
+
+
+Result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringReturned":
+  4,787 ±(99.9%) 0,137 ns/op [Average]
+  (min, avg, max) = (4,752, 4,787, 4,842), stdev = 0,036
+  CI (99.9%): [4,649, 4,924] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringReturned:gc.alloc.rate":
+  9562,586 ±(99.9%) 273,415 MB/sec [Average]
+  (min, avg, max) = (9453,661, 9562,586, 9631,832), stdev = 71,005
+  CI (99.9%): [9289,170, 9836,001] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringReturned:gc.alloc.rate.norm":
+  48,000 ±(99.9%) 0,001 B/op [Average]
+  (min, avg, max) = (48,000, 48,000, 48,000), stdev = 0,001
+  CI (99.9%): [48,000, 48,000] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringReturned:gc.count":
+  95,000 ±(99.9%) 0,001 counts [Sum]
+  (min, avg, max) = (18,000, 19,000, 20,000), stdev = 0,707
+  CI (99.9%): [95,000, 95,000] (assumes normal distribution)
+
+Secondary result "eu.happycoders.jmh.DeadCodeBenchmark.intToStringReturned:gc.time":
+  48,000 ±(99.9%) 0,001 ms [Sum]
+  (min, avg, max) = (9,000, 9,600, 10,000), stdev = 0,548
+  CI (99.9%): [48,000, 48,000] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:00:24
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                 Mode  Cnt     Score     Error   Units
+DeadCodeBenchmark.intToStringConsumed                     avgt    5     4,691 ±   0,306   ns/op
+DeadCodeBenchmark.intToStringConsumed:gc.alloc.rate       avgt    5  9759,995 ± 631,847  MB/sec
+DeadCodeBenchmark.intToStringConsumed:gc.alloc.rate.norm  avgt    5    48,000 ±   0,001    B/op
+DeadCodeBenchmark.intToStringConsumed:gc.count            avgt    5    97,000            counts
+DeadCodeBenchmark.intToStringConsumed:gc.time             avgt    5    47,000                ms
+DeadCodeBenchmark.intToStringDropped                      avgt    5     3,630 ±   0,093   ns/op
+DeadCodeBenchmark.intToStringDropped:gc.alloc.rate        avgt    5  6305,142 ± 160,767  MB/sec
+DeadCodeBenchmark.intToStringDropped:gc.alloc.rate.norm   avgt    5    24,000 ±   0,001    B/op
+DeadCodeBenchmark.intToStringDropped:gc.count             avgt    5    70,000            counts
+DeadCodeBenchmark.intToStringDropped:gc.time              avgt    5    35,000                ms
+DeadCodeBenchmark.intToStringReturned                     avgt    5     4,787 ±   0,137   ns/op
+DeadCodeBenchmark.intToStringReturned:gc.alloc.rate       avgt    5  9562,586 ± 273,415  MB/sec
+DeadCodeBenchmark.intToStringReturned:gc.alloc.rate.norm  avgt    5    48,000 ±   0,001    B/op
+DeadCodeBenchmark.intToStringReturned:gc.count            avgt    5    95,000            counts
+DeadCodeBenchmark.intToStringReturned:gc.time             avgt    5    48,000                ms
+
+Benchmark result is saved to results/m5-pro-jdk27/3-dead-code-prof-gc.json

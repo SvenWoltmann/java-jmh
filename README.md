@@ -38,6 +38,7 @@ All in the package `eu.happycoders.jmh`:
 
 The package `eu.happycoders.jmh.stopwatch` holds what the article measures without JMH, with `System.nanoTime()`:
 
+* `ClockResolution` – the step size of `System.nanoTime()` on the machine it runs on
 * `Stopwatch` – a million conversions, timed once
 * `StopwatchRounds` – the same measurement thirty times in one JVM
 * `StopwatchLogarithm` – a million logarithms per round, added up

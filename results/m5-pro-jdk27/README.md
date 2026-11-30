@@ -7,9 +7,11 @@ Each JMH run has its log (`.txt`) and its result file (`.json`). The logs use th
 | File | Benchmark | Result |
 |---|---|---|
 | `1-stopwatch` | the programs of the `stopwatch` package | see below |
+| `1-clock-resolution` | `ClockResolution` (stopwatch package) | steps of `System.nanoTime()`: 41 or 42 ns in 99.9 % of ten million samples |
 | `2-first-benchmark` | `IntToStringBenchmark`, JMH defaults | 214,750,906 ± 1,175,686 ops/s (4.66 ns per call) |
 | `3-baseline` | `BaselineBenchmark` | empty method 0.245 ns, returning the input 0.314 ns |
 | `3-dead-code` | `DeadCodeBenchmark` | `Math.log()`: dropped 0.244 ns, returned 3.093 ns, consumed 3.097 ns; `Integer.toString()`: dropped 3.607 ns, returned 4.706 ns, consumed 4.633 ns |
+| `3-dead-code-prof-gc` | `DeadCodeBenchmark.intToString*` with `-prof gc -f 1` | dropped 24 bytes per call, returned and consumed 48 bytes |
 | `4-constant-folding` | `ConstantFoldingBenchmark` | `parseInt`: literal 0.240 ns, final field 0.240 ns, non-final field 3.310 ns; `Integer.toString()`: constant 4.511 ns, field 4.676 ns |
 | `5-loop` | `LoopBenchmark` | one number per call 5.852 ns, loop in the method 5.615 ns per number |
 | `6-sorted-data` | `SortedDataBenchmark` | 1,024 elements: sorted 176 ns, shuffled 262 ns; 1,048,576 elements: sorted 183,608 ns, shuffled 1,807,468 ns (each for the whole array) |

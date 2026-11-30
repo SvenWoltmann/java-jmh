@@ -1,0 +1,7 @@
+$ java -cp target/classes eu.happycoders.jmh.stopwatch.ClockResolution
+  41 ns: 3.329.937
+  42 ns: 6.660.402
+  83 ns: 3.273
+  84 ns: 1.630
+ 125 ns: 3.711
+ 166 ns: 258
