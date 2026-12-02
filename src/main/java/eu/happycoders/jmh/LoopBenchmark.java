@@ -38,15 +38,15 @@ public class LoopBenchmark {
   }
 
   @Benchmark
-  public String oneNumberPerCall() {
-    return Integer.toString(numbers[index++ & (SIZE - 1)]);
-  }
-
-  @Benchmark
   @OperationsPerInvocation(SIZE)
   public void allNumbersInALoop(Blackhole blackhole) {
     for (int number : numbers) {
       blackhole.consume(Integer.toString(number));
     }
+  }
+
+  @Benchmark
+  public String oneNumberPerCall() {
+    return Integer.toString(numbers[index++ & (SIZE - 1)]);
   }
 }
