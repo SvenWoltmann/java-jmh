@@ -20,6 +20,7 @@ Each JMH run has its log (`.txt`) and its result file (`.json`). The logs use th
 | `7-prof-gc` | `IntToStringBenchmark` with `-prof gc -f 1` | 48 bytes per call (`gc.alloc.rate.norm`) |
 | `8-batch-size` | `BatchSizeBenchmark` | one second per iteration 2.105 ns per call; batches of 10,000: 26,904 ns per batch |
 | `8-batch-size-4g-heap` | `BatchSizeBenchmark.addForOneSecond` with `-f 1 -jvmArgsAppend "-Xms4g -Xmx4g"` | `OutOfMemoryError` in measurement iteration 2 |
+| `13-threads` | `ThreadsBenchmark`, four threads, run on 2026-12-02 | own counter 1.646 ns, shared counter 23.339 ns |
 | `13-read-write` | `ReadWriteBenchmark`, three readers and one writer | group 2.493 ns, `increment` 4.782 ns, `read` 1.730 ns |
 | `9-fork-0` | `BaselineBenchmark.empty` with `-f 0` | the warnings JMH prints for a run without fork |
 | `14-lprof` | `-lprof` | the profilers JMH 1.37 supports on macOS with JDK 27, and why the others do not run |

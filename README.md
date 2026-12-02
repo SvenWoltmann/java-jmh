@@ -37,6 +37,7 @@ All in the package `eu.happycoders.jmh`:
 * `LoopBenchmark` – one conversion per call against a loop in the benchmark method with `@OperationsPerInvocation`
 * `SortedDataBenchmark` – a loop with a branch over sorted and over shuffled numbers, for a thousand and for a million elements
 * `SingleTypeBenchmark` – `toString()` on an array that holds one type against an array that mixes three
+* `ThreadsBenchmark` – four threads with `@Threads(4)` increment one shared `AtomicLong` (`Scope.Benchmark`) or one each (`Scope.Thread`)
 * `ReadWriteBenchmark` – three threads read an `AtomicLong` while a fourth increments it, with `@Group` and `@GroupThreads`
 * `BatchSizeBenchmark` – appending to an `ArrayList` for one second per iteration against `SingleShotTime` with a batch size of 10,000
 
