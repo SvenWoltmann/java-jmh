@@ -33,7 +33,7 @@ All in the package `eu.happycoders.jmh`:
 * `IntToStringBenchmark` – the first benchmark: `Integer.toString()` in one method, everything else left to the JMH defaults
 * `BaselineBenchmark` – an empty method and one that returns its input: what a call through the harness costs
 * `DeadCodeBenchmark` – a result that is dropped, returned, or handed to a `Blackhole`, for `Math.log()` and for `Integer.toString()`
-* `ConstantFoldingBenchmark` – a constant as input against a non-final field, for `Integer.parseInt()` and for `Integer.toString()`
+* `ConstantFoldingBenchmark` – the same input as a literal, from a final field, and from a non-final field, for `Integer.parseInt()` and for `Integer.toString()`
 * `LoopBenchmark` – one conversion per call against a loop in the benchmark method with `@OperationsPerInvocation`
 * `SortedDataBenchmark` – a loop with a branch over sorted and over shuffled numbers, for a thousand and for a million elements
 * `SingleTypeBenchmark` – `toString()` on an array that holds one type against an array that mixes three

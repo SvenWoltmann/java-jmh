@@ -12,58 +12,58 @@ WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Timeout: 10 min per iteration
 # Threads: 1 thread, will synchronize iterations
 # Benchmark mode: Average time, time/op
-# Benchmark: eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfConstant
+# Benchmark: eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfField
 
-# Run progress: 0,00% complete, ETA 00:02:00
+# Run progress: 0,00% complete, ETA 00:02:24
 # Fork: 1 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 5,020 ns/op
-# Warmup Iteration   2: 4,526 ns/op
-# Warmup Iteration   3: 4,475 ns/op
-Iteration   1: 4,495 ns/op
-Iteration   2: 4,502 ns/op
-Iteration   3: 4,477 ns/op
-Iteration   4: 4,505 ns/op
-Iteration   5: 4,494 ns/op
+# Warmup Iteration   1: 6,359 ns/op
+# Warmup Iteration   2: 4,561 ns/op
+# Warmup Iteration   3: 4,605 ns/op
+Iteration   1: 4,526 ns/op
+Iteration   2: 4,509 ns/op
+Iteration   3: 4,509 ns/op
+Iteration   4: 4,489 ns/op
+Iteration   5: 4,514 ns/op
 
-# Run progress: 6,67% complete, ETA 00:01:54
+# Run progress: 5,56% complete, ETA 00:02:19
 # Fork: 2 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 6,686 ns/op
-# Warmup Iteration   2: 4,484 ns/op
-# Warmup Iteration   3: 4,492 ns/op
-Iteration   1: 4,565 ns/op
-Iteration   2: 4,557 ns/op
-Iteration   3: 4,539 ns/op
-Iteration   4: 4,491 ns/op
-Iteration   5: 4,471 ns/op
+# Warmup Iteration   1: 6,224 ns/op
+# Warmup Iteration   2: 4,614 ns/op
+# Warmup Iteration   3: 4,513 ns/op
+Iteration   1: 4,507 ns/op
+Iteration   2: 4,531 ns/op
+Iteration   3: 4,552 ns/op
+Iteration   4: 4,516 ns/op
+Iteration   5: 4,550 ns/op
 
-# Run progress: 13,33% complete, ETA 00:01:46
+# Run progress: 11,11% complete, ETA 00:02:10
 # Fork: 3 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 5,017 ns/op
-# Warmup Iteration   2: 4,510 ns/op
-# Warmup Iteration   3: 4,448 ns/op
-Iteration   1: 4,506 ns/op
-Iteration   2: 4,565 ns/op
-Iteration   3: 4,522 ns/op
-Iteration   4: 4,461 ns/op
-Iteration   5: 4,517 ns/op
+# Warmup Iteration   1: 5,076 ns/op
+# Warmup Iteration   2: 4,574 ns/op
+# Warmup Iteration   3: 4,590 ns/op
+Iteration   1: 4,578 ns/op
+Iteration   2: 4,537 ns/op
+Iteration   3: 4,584 ns/op
+Iteration   4: 4,539 ns/op
+Iteration   5: 4,531 ns/op
 
 
-Result "eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfConstant":
-  4,511 ±(99.9%) 0,035 ns/op [Average]
-  (min, avg, max) = (4,461, 4,511, 4,565), stdev = 0,033
-  CI (99.9%): [4,476, 4,546] (assumes normal distribution)
+Result "eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfField":
+  4,531 ±(99.9%) 0,028 ns/op [Average]
+  (min, avg, max) = (4,489, 4,531, 4,584), stdev = 0,027
+  CI (99.9%): [4,503, 4,560] (assumes normal distribution)
 
 
 # JMH version: 1.37
@@ -76,58 +76,122 @@ Result "eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfConstant":
 # Timeout: 10 min per iteration
 # Threads: 1 thread, will synchronize iterations
 # Benchmark mode: Average time, time/op
-# Benchmark: eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfField
+# Benchmark: eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfFinalField
 
-# Run progress: 20,00% complete, ETA 00:01:37
+# Run progress: 16,67% complete, ETA 00:02:02
 # Fork: 1 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 6,715 ns/op
-# Warmup Iteration   2: 4,659 ns/op
-# Warmup Iteration   3: 4,699 ns/op
-Iteration   1: 4,754 ns/op
-Iteration   2: 4,681 ns/op
-Iteration   3: 4,701 ns/op
-Iteration   4: 4,639 ns/op
-Iteration   5: 4,634 ns/op
+# Warmup Iteration   1: 4,819 ns/op
+# Warmup Iteration   2: 4,359 ns/op
+# Warmup Iteration   3: 4,373 ns/op
+Iteration   1: 4,352 ns/op
+Iteration   2: 4,331 ns/op
+Iteration   3: 4,324 ns/op
+Iteration   4: 4,347 ns/op
+Iteration   5: 4,363 ns/op
 
-# Run progress: 26,67% complete, ETA 00:01:29
+# Run progress: 22,22% complete, ETA 00:01:54
 # Fork: 2 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 6,653 ns/op
-# Warmup Iteration   2: 4,640 ns/op
-# Warmup Iteration   3: 4,725 ns/op
-Iteration   1: 4,758 ns/op
-Iteration   2: 4,687 ns/op
-Iteration   3: 4,665 ns/op
-Iteration   4: 4,634 ns/op
-Iteration   5: 4,619 ns/op
+# Warmup Iteration   1: 4,786 ns/op
+# Warmup Iteration   2: 4,399 ns/op
+# Warmup Iteration   3: 4,372 ns/op
+Iteration   1: 4,359 ns/op
+Iteration   2: 4,369 ns/op
+Iteration   3: 4,406 ns/op
+Iteration   4: 4,384 ns/op
+Iteration   5: 4,385 ns/op
 
-# Run progress: 33,33% complete, ETA 00:01:21
+# Run progress: 27,78% complete, ETA 00:01:46
 # Fork: 3 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 5,232 ns/op
-# Warmup Iteration   2: 4,702 ns/op
-# Warmup Iteration   3: 4,677 ns/op
-Iteration   1: 4,681 ns/op
-Iteration   2: 4,674 ns/op
-Iteration   3: 4,683 ns/op
-Iteration   4: 4,672 ns/op
-Iteration   5: 4,664 ns/op
+# Warmup Iteration   1: 6,179 ns/op
+# Warmup Iteration   2: 4,433 ns/op
+# Warmup Iteration   3: 4,377 ns/op
+Iteration   1: 4,331 ns/op
+Iteration   2: 4,357 ns/op
+Iteration   3: 4,358 ns/op
+Iteration   4: 4,360 ns/op
+Iteration   5: 4,364 ns/op
 
 
-Result "eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfField":
-  4,676 ±(99.9%) 0,042 ns/op [Average]
-  (min, avg, max) = (4,619, 4,676, 4,758), stdev = 0,040
-  CI (99.9%): [4,634, 4,719] (assumes normal distribution)
+Result "eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfFinalField":
+  4,359 ±(99.9%) 0,023 ns/op [Average]
+  (min, avg, max) = (4,324, 4,359, 4,406), stdev = 0,022
+  CI (99.9%): [4,336, 4,383] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfLiteral
+
+# Run progress: 33,33% complete, ETA 00:01:37
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6,128 ns/op
+# Warmup Iteration   2: 4,399 ns/op
+# Warmup Iteration   3: 4,343 ns/op
+Iteration   1: 4,369 ns/op
+Iteration   2: 4,343 ns/op
+Iteration   3: 4,360 ns/op
+Iteration   4: 4,417 ns/op
+Iteration   5: 4,326 ns/op
+
+# Run progress: 38,89% complete, ETA 00:01:29
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4,793 ns/op
+# Warmup Iteration   2: 4,430 ns/op
+# Warmup Iteration   3: 4,357 ns/op
+Iteration   1: 4,384 ns/op
+Iteration   2: 4,380 ns/op
+Iteration   3: 4,358 ns/op
+Iteration   4: 4,398 ns/op
+Iteration   5: 4,350 ns/op
+
+# Run progress: 44,44% complete, ETA 00:01:21
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4,809 ns/op
+# Warmup Iteration   2: 4,408 ns/op
+# Warmup Iteration   3: 4,346 ns/op
+Iteration   1: 4,358 ns/op
+Iteration   2: 4,347 ns/op
+Iteration   3: 4,396 ns/op
+Iteration   4: 4,381 ns/op
+Iteration   5: 4,353 ns/op
+
+
+Result "eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfLiteral":
+  4,368 ±(99.9%) 0,026 ns/op [Average]
+  (min, avg, max) = (4,326, 4,368, 4,417), stdev = 0,024
+  CI (99.9%): [4,342, 4,394] (assumes normal distribution)
 
 
 # JMH version: 1.37
@@ -142,56 +206,56 @@ Result "eu.happycoders.jmh.ConstantFoldingBenchmark.intToStringOfField":
 # Benchmark mode: Average time, time/op
 # Benchmark: eu.happycoders.jmh.ConstantFoldingBenchmark.parseIntOfField
 
-# Run progress: 40,00% complete, ETA 00:01:13
+# Run progress: 50,00% complete, ETA 00:01:13
 # Fork: 1 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3,306 ns/op
-# Warmup Iteration   2: 3,358 ns/op
-# Warmup Iteration   3: 3,303 ns/op
-Iteration   1: 3,308 ns/op
-Iteration   2: 3,303 ns/op
-Iteration   3: 3,300 ns/op
-Iteration   4: 3,299 ns/op
-Iteration   5: 3,298 ns/op
+# Warmup Iteration   1: 3,288 ns/op
+# Warmup Iteration   2: 3,321 ns/op
+# Warmup Iteration   3: 3,285 ns/op
+Iteration   1: 3,267 ns/op
+Iteration   2: 3,269 ns/op
+Iteration   3: 3,270 ns/op
+Iteration   4: 3,276 ns/op
+Iteration   5: 3,266 ns/op
 
-# Run progress: 46,67% complete, ETA 00:01:05
+# Run progress: 55,56% complete, ETA 00:01:05
 # Fork: 2 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3,307 ns/op
-# Warmup Iteration   2: 3,344 ns/op
-# Warmup Iteration   3: 3,322 ns/op
-Iteration   1: 3,320 ns/op
-Iteration   2: 3,318 ns/op
-Iteration   3: 3,317 ns/op
-Iteration   4: 3,314 ns/op
-Iteration   5: 3,313 ns/op
+# Warmup Iteration   1: 3,236 ns/op
+# Warmup Iteration   2: 3,312 ns/op
+# Warmup Iteration   3: 3,269 ns/op
+Iteration   1: 3,271 ns/op
+Iteration   2: 3,291 ns/op
+Iteration   3: 3,287 ns/op
+Iteration   4: 3,279 ns/op
+Iteration   5: 3,304 ns/op
 
-# Run progress: 53,33% complete, ETA 00:00:57
+# Run progress: 61,11% complete, ETA 00:00:57
 # Fork: 3 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3,284 ns/op
-# Warmup Iteration   2: 3,347 ns/op
-# Warmup Iteration   3: 3,311 ns/op
-Iteration   1: 3,315 ns/op
-Iteration   2: 3,312 ns/op
-Iteration   3: 3,309 ns/op
-Iteration   4: 3,320 ns/op
-Iteration   5: 3,311 ns/op
+# Warmup Iteration   1: 3,348 ns/op
+# Warmup Iteration   2: 3,322 ns/op
+# Warmup Iteration   3: 3,280 ns/op
+Iteration   1: 3,275 ns/op
+Iteration   2: 3,285 ns/op
+Iteration   3: 3,286 ns/op
+Iteration   4: 3,278 ns/op
+Iteration   5: 3,273 ns/op
 
 
 Result "eu.happycoders.jmh.ConstantFoldingBenchmark.parseIntOfField":
-  3,310 ±(99.9%) 0,008 ns/op [Average]
-  (min, avg, max) = (3,298, 3,310, 3,320), stdev = 0,007
-  CI (99.9%): [3,302, 3,318] (assumes normal distribution)
+  3,278 ±(99.9%) 0,011 ns/op [Average]
+  (min, avg, max) = (3,266, 3,278, 3,304), stdev = 0,010
+  CI (99.9%): [3,267, 3,290] (assumes normal distribution)
 
 
 # JMH version: 1.37
@@ -206,22 +270,22 @@ Result "eu.happycoders.jmh.ConstantFoldingBenchmark.parseIntOfField":
 # Benchmark mode: Average time, time/op
 # Benchmark: eu.happycoders.jmh.ConstantFoldingBenchmark.parseIntOfFinalField
 
-# Run progress: 60,00% complete, ETA 00:00:48
+# Run progress: 66,67% complete, ETA 00:00:48
 # Fork: 1 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 0,241 ns/op
-# Warmup Iteration   2: 0,240 ns/op
-# Warmup Iteration   3: 0,241 ns/op
-Iteration   1: 0,241 ns/op
+# Warmup Iteration   2: 0,242 ns/op
+# Warmup Iteration   3: 0,240 ns/op
+Iteration   1: 0,240 ns/op
 Iteration   2: 0,240 ns/op
 Iteration   3: 0,240 ns/op
 Iteration   4: 0,240 ns/op
-Iteration   5: 0,244 ns/op
+Iteration   5: 0,240 ns/op
 
-# Run progress: 66,67% complete, ETA 00:00:40
+# Run progress: 72,22% complete, ETA 00:00:40
 # Fork: 2 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
@@ -229,33 +293,33 @@ WARNING: Please consider reporting this to the maintainers of class org.openjdk.
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 0,241 ns/op
 # Warmup Iteration   2: 0,240 ns/op
-# Warmup Iteration   3: 0,240 ns/op
+# Warmup Iteration   3: 0,241 ns/op
 Iteration   1: 0,240 ns/op
-Iteration   2: 0,240 ns/op
+Iteration   2: 0,242 ns/op
 Iteration   3: 0,240 ns/op
 Iteration   4: 0,240 ns/op
 Iteration   5: 0,240 ns/op
 
-# Run progress: 73,33% complete, ETA 00:00:32
+# Run progress: 77,78% complete, ETA 00:00:32
 # Fork: 3 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 0,241 ns/op
-# Warmup Iteration   2: 0,241 ns/op
-# Warmup Iteration   3: 0,240 ns/op
+# Warmup Iteration   2: 0,244 ns/op
+# Warmup Iteration   3: 0,243 ns/op
 Iteration   1: 0,240 ns/op
 Iteration   2: 0,240 ns/op
 Iteration   3: 0,240 ns/op
-Iteration   4: 0,240 ns/op
+Iteration   4: 0,304 ns/op
 Iteration   5: 0,240 ns/op
 
 
 Result "eu.happycoders.jmh.ConstantFoldingBenchmark.parseIntOfFinalField":
-  0,240 ±(99.9%) 0,001 ns/op [Average]
-  (min, avg, max) = (0,240, 0,240, 0,244), stdev = 0,001
-  CI (99.9%): [0,239, 0,242] (assumes normal distribution)
+  0,244 ±(99.9%) 0,018 ns/op [Average]
+  (min, avg, max) = (0,240, 0,244, 0,304), stdev = 0,017
+  CI (99.9%): [0,227, 0,262] (assumes normal distribution)
 
 
 # JMH version: 1.37
@@ -270,8 +334,23 @@ Result "eu.happycoders.jmh.ConstantFoldingBenchmark.parseIntOfFinalField":
 # Benchmark mode: Average time, time/op
 # Benchmark: eu.happycoders.jmh.ConstantFoldingBenchmark.parseIntOfLiteral
 
-# Run progress: 80,00% complete, ETA 00:00:24
+# Run progress: 83,33% complete, ETA 00:00:24
 # Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 0,300 ns/op
+# Warmup Iteration   2: 0,240 ns/op
+# Warmup Iteration   3: 0,240 ns/op
+Iteration   1: 0,240 ns/op
+Iteration   2: 0,240 ns/op
+Iteration   3: 0,240 ns/op
+Iteration   4: 0,240 ns/op
+Iteration   5: 0,240 ns/op
+
+# Run progress: 88,89% complete, ETA 00:00:16
+# Fork: 2 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
@@ -283,31 +362,16 @@ Iteration   1: 0,240 ns/op
 Iteration   2: 0,240 ns/op
 Iteration   3: 0,241 ns/op
 Iteration   4: 0,240 ns/op
-Iteration   5: 0,241 ns/op
-
-# Run progress: 86,67% complete, ETA 00:00:16
-# Fork: 2 of 3
-WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
-WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
-WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 0,242 ns/op
-# Warmup Iteration   2: 0,299 ns/op
-# Warmup Iteration   3: 0,304 ns/op
-Iteration   1: 0,240 ns/op
-Iteration   2: 0,240 ns/op
-Iteration   3: 0,240 ns/op
-Iteration   4: 0,240 ns/op
 Iteration   5: 0,240 ns/op
 
-# Run progress: 93,33% complete, ETA 00:00:08
+# Run progress: 94,44% complete, ETA 00:00:08
 # Fork: 3 of 3
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/sven/Projects/HappyCoders/git-articles/java-jmh/target/benchmarks.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 0,241 ns/op
-# Warmup Iteration   2: 0,240 ns/op
+# Warmup Iteration   2: 0,241 ns/op
 # Warmup Iteration   3: 0,240 ns/op
 Iteration   1: 0,240 ns/op
 Iteration   2: 0,240 ns/op
@@ -319,10 +383,10 @@ Iteration   5: 0,240 ns/op
 Result "eu.happycoders.jmh.ConstantFoldingBenchmark.parseIntOfLiteral":
   0,240 ±(99.9%) 0,001 ns/op [Average]
   (min, avg, max) = (0,240, 0,240, 0,241), stdev = 0,001
-  CI (99.9%): [0,240, 0,241] (assumes normal distribution)
+  CI (99.9%): [0,240, 0,240] (assumes normal distribution)
 
 
-# Run complete. Total time: 00:02:02
+# Run complete. Total time: 00:02:26
 
 REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
 why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
@@ -336,11 +400,12 @@ works, and factor in a small probability of new VM bugs. Additionally, while com
 different JVMs are already problematic, the performance difference caused by different Blackhole
 modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
 
-Benchmark                                       Mode  Cnt  Score    Error  Units
-ConstantFoldingBenchmark.intToStringOfConstant  avgt   15  4,511 ±  0,035  ns/op
-ConstantFoldingBenchmark.intToStringOfField     avgt   15  4,676 ±  0,042  ns/op
-ConstantFoldingBenchmark.parseIntOfField        avgt   15  3,310 ±  0,008  ns/op
-ConstantFoldingBenchmark.parseIntOfFinalField   avgt   15  0,240 ±  0,001  ns/op
-ConstantFoldingBenchmark.parseIntOfLiteral      avgt   15  0,240 ±  0,001  ns/op
+Benchmark                                         Mode  Cnt  Score    Error  Units
+ConstantFoldingBenchmark.intToStringOfField       avgt   15  4,531 ±  0,028  ns/op
+ConstantFoldingBenchmark.intToStringOfFinalField  avgt   15  4,359 ±  0,023  ns/op
+ConstantFoldingBenchmark.intToStringOfLiteral     avgt   15  4,368 ±  0,026  ns/op
+ConstantFoldingBenchmark.parseIntOfField          avgt   15  3,278 ±  0,011  ns/op
+ConstantFoldingBenchmark.parseIntOfFinalField     avgt   15  0,244 ±  0,018  ns/op
+ConstantFoldingBenchmark.parseIntOfLiteral        avgt   15  0,240 ±  0,001  ns/op
 
-Benchmark result is saved to /Users/sven/Projects/HappyCoders/git-articles/java-jmh/results/m5-pro-jdk27/4-constant-folding.json
+Benchmark result is saved to results/m5-pro-jdk27/4-constant-folding.json

@@ -12,8 +12,8 @@ import org.openjdk.jmh.annotations.State;
 import org.openjdk.jmh.annotations.Warmup;
 
 /**
- * The input as a constant against the input from a non-final field: for parsing a string, which the
- * JIT compiler carries out completely at compile time, and for the conversion to a string.
+ * The same input as a literal, from a final field, and from a non-final field: for parsing a string,
+ * which the JIT compiler carries out completely at compile time, and for the conversion to a string.
  */
 @BenchmarkMode(Mode.AverageTime)
 @OutputTimeUnit(TimeUnit.NANOSECONDS)
@@ -23,10 +23,10 @@ import org.openjdk.jmh.annotations.Warmup;
 @State(Scope.Benchmark)
 public class ConstantFoldingBenchmark {
 
-  private static final int CONSTANT = 1_234_567;
-
   private final String finalText = "1234567";
   private String text = "1234567";
+
+  private final int finalNumber = 1_234_567;
   private int number = 1_234_567;
 
   @Benchmark
@@ -45,8 +45,13 @@ public class ConstantFoldingBenchmark {
   }
 
   @Benchmark
-  public String intToStringOfConstant() {
-    return Integer.toString(CONSTANT);
+  public String intToStringOfLiteral() {
+    return Integer.toString(1_234_567);
+  }
+
+  @Benchmark
+  public String intToStringOfFinalField() {
+    return Integer.toString(finalNumber);
   }
 
   @Benchmark

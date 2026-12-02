@@ -12,7 +12,7 @@ Each JMH run has its log (`.txt`) and its result file (`.json`). The logs use th
 | `3-baseline` | `BaselineBenchmark` | empty method 0.245 ns, returning the input 0.314 ns |
 | `3-dead-code` | `DeadCodeBenchmark` | `Math.log()`: dropped 0.244 ns, returned 3.093 ns, consumed 3.097 ns; `Integer.toString()`: dropped 3.607 ns, returned 4.706 ns, consumed 4.633 ns |
 | `3-dead-code-prof-gc` | `DeadCodeBenchmark.intToString*` with `-prof gc -f 1` | dropped 24 bytes per call, returned and consumed 48 bytes |
-| `4-constant-folding` | `ConstantFoldingBenchmark` | `parseInt`: literal 0.240 ns, final field 0.240 ns, non-final field 3.310 ns; `Integer.toString()`: constant 4.511 ns, field 4.676 ns |
+| `4-constant-folding` | `ConstantFoldingBenchmark`, run on 2026-12-02 | `parseInt`: literal 0.240 ns, final field 0.244 ns, non-final field 3.278 ns; `Integer.toString()`: literal 4.368 ns, final field 4.359 ns, non-final field 4.531 ns |
 | `5-loop` | `LoopBenchmark` | one number per call 5.852 ns, loop in the method 5.615 ns per number |
 | `6-sorted-data` | `SortedDataBenchmark` | 1,024 elements: sorted 176 ns, shuffled 262 ns; 1,048,576 elements: sorted 183,608 ns, shuffled 1,807,468 ns (each for the whole array) |
 | `6-single-type` | `SingleTypeBenchmark` | only `Integer` 4.357 ns, only `Long` 4.288 ns, only `Short` 4.301 ns, mixed 6.344 ns |
