@@ -12,8 +12,9 @@ import org.openjdk.jmh.annotations.State;
 import org.openjdk.jmh.annotations.Warmup;
 
 /**
- * The same input as a literal, from a final field, and from a non-final field: for parsing a string,
- * which the JIT compiler carries out completely at compile time, and for the conversion to a string.
+ * The same input as a literal, from a final field, and from a non-final field: for parsing a
+ * string, which the JIT compiler carries out completely at compile time, and for the conversion to
+ * a string.
  */
 @BenchmarkMode(Mode.AverageTime)
 @OutputTimeUnit(TimeUnit.NANOSECONDS)
