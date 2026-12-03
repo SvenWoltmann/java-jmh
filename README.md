@@ -5,7 +5,7 @@
 [![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=SvenWoltmann_java-jmh&metric=reliability_rating)](https://sonarcloud.io/dashboard?id=SvenWoltmann_java-jmh)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=SvenWoltmann_java-jmh&metric=security_rating)](https://sonarcloud.io/dashboard?id=SvenWoltmann_java-jmh)
 
-The benchmarks and stopwatch programs of the HappyCoders.eu article on the Java Microbenchmark Harness (JMH). The article is in preparation; the links follow with its publication.
+The benchmarks and stopwatch programs of the HappyCoders.eu article “JMH (Java Microbenchmark Harness): Benchmark Code Correctly” ([English](https://www.happycoders.eu/java/java-jmh/), [German](https://www.happycoders.eu/de/java/java-jmh/)).
 
 The project is set up the way the JMH Maven archetype generates it, with the one addition JDK 23 and newer need: the annotation processor `jmh-generator-annprocess` is named in the `annotationProcessorPaths` of the compiler plugin.
 
